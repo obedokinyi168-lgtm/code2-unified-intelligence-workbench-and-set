@@ -7,11 +7,16 @@ This register separates confirmed project facts, requirements adopted for the so
 | ID | Fact | Status |
 |---|---|---|
 | FACT-001 | Project name is BOT PROGRAM | Confirmed |
-| FACT-002 | Supabase project BOT-PROGRAM exists; ref `dmqncdikbafplzihvmiq` | Provisioned |
-| FACT-003 | Supabase region is Mumbai (`ap-south-1`) | Confirmed |
+| FACT-002 | Supabase project BOT-PROGRAM exists; ref `dmqncdikbafplzihvmiq` | Provisioned and healthy |
+| FACT-003 | Supabase region is Mumbai (`ap-south-1`); PostgreSQL 17 | Confirmed |
 | FACT-004 | GitHub repository is `obedokinyi168-lgtm/code2-unified-intelligence-workbench-and-set` | Confirmed |
 | FACT-005 | GitHub default branch is `main` | Confirmed |
-| FACT-006 | Repository baseline documentation has been committed | Confirmed |
+| FACT-006 | Repository baseline documentation and initial core code are committed | Confirmed |
+| FACT-007 | Existing database migrations are `initial_governance_and_rbac` and `audit_access_and_immutability` | Confirmed |
+| FACT-008 | Public schema contains 19 application tables; RLS is enabled on all 19 | Inspected; policy semantics still require testing |
+| FACT-009 | Next.js App Router, React and TypeScript selected for the first web client | Implemented as initial scaffold |
+| FACT-010 | Responsive dashboard, agent catalogue and preview-only task console committed | Implemented; not production tested |
+| FACT-011 | GitHub Actions type-check/build workflow committed | Awaiting verified run result |
 
 ## Requirements established by user direction
 
@@ -48,19 +53,22 @@ This register separates confirmed project facts, requirements adopted for the so
 | OPEN-001 | Define application user groups, roles, and approval boundaries | Open |
 | OPEN-002 | Complete authoritative Notion source inventory and reconcile code register records | Open |
 | OPEN-003 | Define data classification, privacy, retention, and deletion rules | Open |
-| OPEN-004 | Approve Supabase schema, identity model, and row-level security design | Open |
-| OPEN-005 | Select application framework and runtime | Open |
-| OPEN-006 | Select hosting and deployment topology | Open |
+| OPEN-004 | Review exact Supabase policies/grants and approve the application access model | Open |
+| OPEN-005 | Select application framework and runtime | Resolved: Next.js App Router, React and TypeScript for first web client |
+| OPEN-006 | Select hosting and deployment topology | Open; Vercel not linked or deployed |
 | OPEN-007 | Define approved external providers and integration scopes | Open |
 | OPEN-008 | Define backup, recovery, monitoring, and availability objectives | Open |
 | OPEN-009 | Define independent testing and acceptance authority | Open |
+| OPEN-010 | Connect Supabase Auth and implement secure application sessions | Open |
+| OPEN-011 | Select approved AI model/provider and configure server-side credentials | Open |
+| OPEN-012 | Implement Notion synchronisation and permission-aware retrieval | Open |
 
 ## Change record
 
-### 2026-12-08 — MATRIX 1 and all-codes scope
-- User clarified that BOT PROGRAM must perform the work of MATRIX 1 and support all codes.
-- Expanded project purpose from a generic bot to an institutional research/investigation/information-management platform.
-- Added institutional boundaries, code registry requirements, JOSE and OBE responsibilities, CODE 4 draft safeguards, CODE 3 termination safeguard, and Framework A/B/C namespace separation.
-- Created a detailed operating-model requirements document in the connected Notion Documents database.
-- No institutional constitution, code mandate, or approval status was changed.
-- No application code, Supabase schema, or production deployment was created.
+### 2026-12-08 — Initial Core Application scaffold
+- Added a responsive Next.js App Router dashboard and mobile-friendly navigation under `bot-starter/`.
+- Added a catalogue of JOSE, OBE, CODE 001, CODE 2, CODE 4, CODE 5, CODE 6, CODE 7 and Framework A/B/C. The catalogue is informational and does not enable agent execution.
+- Added a task-console preview and a fail-closed API route returning HTTP 501 until authentication, mandate validation, permissions and an approved AI provider are connected.
+- Added a GitHub Actions workflow for type checking and production build. A successful workflow run has not yet been verified.
+- Inspected the existing Supabase project, migration history, public schema and RLS enablement. No database schema was changed during this step.
+- Updated architecture and status documentation. No institutional constitution, code mandate, or approval status was changed.
