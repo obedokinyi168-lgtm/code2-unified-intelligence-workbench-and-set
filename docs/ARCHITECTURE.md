@@ -1,7 +1,7 @@
 # BOT PROGRAM — Architecture Baseline
 
 **Purpose:** AI-enabled operational platform supporting MATRIX 1 and its complete code system.  
-**Status:** Requirements and architecture baseline; implementation not yet started.
+**Status:** Requirements baseline plus first responsive web interface scaffold; backend and agent execution remain pending.
 
 ## 1. Architectural boundary
 
@@ -9,39 +9,51 @@ BOT PROGRAM is the software platform. MATRIX 1 is the institution. The platform 
 
 The application must be modular and configurable. Do not encode an assumed code list, mandate, or approval state as permanent business logic. Load those attributes from a verified, version-aware Master Code Register with source provenance and change history.
 
-## 2. Core logical services
+## 2. Application stack and current status
 
-### 2.1 Institutional command and control
+- Web application: Next.js App Router, React and TypeScript in `bot-starter/`.
+- Styling: responsive CSS; initial dashboard and navigation are implemented.
+- API: a preview-only POST route validates a selected workspace and task message, then returns HTTP 501 without executing the task. This fail-closed behaviour is intentional.
+- Source control: GitHub repository on the `main` branch.
+- CI: GitHub Actions workflow added for type-checking and production build; execution result is not yet verified.
+- Database: existing Supabase BOT-PROGRAM project in Mumbai (`ap-south-1`), PostgreSQL 17.
+- Existing database migrations: `initial_governance_and_rbac` and `audit_access_and_immutability`.
+- Existing public application schema: 19 tables. RLS is enabled on each of the 19 public tables. Policy semantics still require review and application-level tests.
+- Hosting: Vercel deployment not yet configured or verified.
+
+## 3. Core logical services
+
+### 3.1 Institutional command and control
 Project intake, work assignment, task queues, dashboards, review routing, decision records, notifications, escalation, and status monitoring.
 
-### 2.2 Master Code Register
+### 3.2 Master Code Register
 Exact code identity and title, mandate, responsible system, divisions/sections, version lineage, dependencies, approval state, effective dates where evidenced, source records, discrepancies, and audit history. Unverified or missing fields remain explicitly unverified.
 
-### 2.3 JOSE investigation and evidence intelligence
+### 3.3 JOSE investigation and evidence intelligence
 Research protocols, source discovery, source hierarchy, institutional verification, evidence and claim registers, source appraisal, full-text examination, extraction, confidence assessments, discrepancy management, analysis, and quality review.
 
-### 2.4 CODE 4 methodology controls
+### 3.4 CODE 4 methodology controls
 Configurable research lifecycle and evidence standards: planning, source identification, screening, retrieval, full-text reading, extraction, traceability, confidence, provenance, comparability, quality audits, and acceptance gates. CODE 4 Version 1.2 is currently draft pending formal adoption; software implementation cannot change that status.
 
-### 2.5 Code-specific workspaces
+### 3.5 Code-specific workspaces
 Each active code receives an independent workspace configured from its verified mandate and approved procedures. Code data, permissions, outputs, and versions remain separately attributable. Terminated CODE 3 is preserved as historical/closed; it is not an active workflow unless a new authorised decision changes its status.
 
-### 2.6 Research and reference intelligence
+### 3.6 Research and reference intelligence
 Search logs, source-family coverage, bibliographic metadata, DOI/URL capture, full-text access and reading statuses, source appraisal, page-specific extraction, citation alignment, duplicate detection, and reference verification.
 
-### 2.7 Technical analysis workbench
+### 3.7 Technical analysis workbench
 Controlled datasets, isolated computational execution, analytical tools, test evidence, technical reports, and specialist routing. Framework A/B/C are separate namespaces; shared infrastructure does not authorise cross-framework data access or merge their mandates.
 
-### 2.8 OBE information and document management
+### 3.8 OBE information and document management
 Document registration, originating-system attribution, title/creator/type/version, lifecycle status, PDF and editable Word records, archive location, custody state, duplicate/version reconciliation, preservation, retrieval, and handover. OBE remains the central document-control custodian; originating systems retain content and approval ownership.
 
-### 2.9 Content production
+### 3.9 Content production
 Evidence-linked reports, research dossiers, literature reviews, academic handbooks, institutional reports, and Word/PDF outputs. Each output records its source set, version, review status, approval status, and archive handover.
 
-### 2.10 Workflow automation and audit
+### 3.10 Workflow automation and audit
 Scheduled/event-driven tasks, controlled retries, notifications, approval gates, exception queues, audit events, data lineage, reproducibility records, and exportable audit reports. Automation must never bypass reserved approvals or permissions.
 
-## 3. Research lifecycle
+## 4. Research lifecycle
 
 1. Intake and mandate validation.
 2. Research question, scope, protocol, and review plan.
@@ -58,48 +70,58 @@ Scheduled/event-driven tasks, controlled retries, notifications, approval gates,
 
 Metadata or abstract-only access must never be reported as full-text examination. Claims must map to source locations. Contradictions, limitations, and unresolved gaps must be retained.
 
-## 4. Data and integration architecture
+## 5. Existing Supabase application data model
+
+The inspected public schema includes institutional entities and versions, agent definitions and runs, application roles and permissions, role assignments, approval requests, audit events, projects, work items, source records, evidence claims, documents, referrals, source links, user profiles, and integration connection metadata.
+
+RLS is enabled on all inspected public tables. Before application access is enabled, inspect the exact policies, grants, ownership model and foreign-key relationships; test each access path as anonymous, authenticated and appropriately scoped users. Do not assume that RLS being enabled alone proves the policies are correct.
+
+Use the existing schema as the starting point. Do not create duplicate tables or replace the existing governance/RBAC model without a reviewed migration and explicit need.
+
+## 6. Integration architecture
 
 - **Notion:** shared knowledge and working-control layer for existing institutional records, registers, decisions, and research archives. Integration must respect workspace permissions and preserve source links.
 - **GitHub:** source code, SQL migrations, tests, technical documentation, release history, and reviewed engineering changes.
-- **Supabase:** BOT PROGRAM application data, identity integration, and storage metadata after domain and access models are approved. Project is provisioned; schema and policies are not implemented.
+- **Supabase:** BOT PROGRAM application data, identity integration, and storage metadata. Existing schema is provisioned; application auth integration remains pending.
 - **External research providers:** server-side adapters with scoped credentials, retrieval dates, source URLs, query logs, access limitations, and extraction status.
-- **Application hosting:** not selected. Do not assume a previous Code 2 hosting proposal automatically applies to BOT PROGRAM.
+- **Hosting:** Vercel is a candidate deployment platform; no project linkage or live deployment is verified yet.
 
 These systems have distinct responsibilities. GitHub is not OBE's archive, Notion is not a substitute for source evidence, and Supabase is not an institutional authority register unless records are reconciled to their authoritative source.
 
-## 5. Security and governance
+## 7. Security and governance
 
 - Least privilege and role-based access across platform administration, JOSE investigation/review, OBE custody, originating-code ownership, independent review, and ordinary users.
 - Separate code and framework data namespaces; enforce permissions server-side and through database policies.
 - Human approval required for mandate changes, code adoption, termination/reactivation, formal findings, final release, and archive custody acceptance.
 - Never expose service-role keys, tokens, database passwords, or secrets in client code or Git.
-- Enable and test Supabase row-level security for all API-exposed tables.
+- Keep RLS enabled and test policies for every application table and operation.
 - Separate development, test, and production environments.
 - Record security-relevant events without logging credentials or unnecessary sensitive content.
 - Apply privacy, retention, deletion, ethics, copyright, and access restrictions to source material and outputs.
 
-## 6. Status and provenance model
+## 8. Status and provenance model
 
 Keep design, institutional approval, implementation, test, verification, and operational states separate. Examples include proposed, draft, approved, implemented, tested, deployed, independently verified, suspended, and terminated.
 
 Distinguish primary evidence, secondary evidence, analyst interpretation, automated extraction, unresolved discrepancy, provisional record, and human-approved decision. Record exact wording, source, retrieval date, confidence, limitations, and reviewer/approval history.
 
-## 7. Implementation phases
+## 9. Implementation phases
 
 1. **Source-of-truth inventory:** review Notion records, constitutions, code registers, CODE 4 operating records, code-specific procedures, OBE archives, and Code 2 software records.
-2. **Core data model:** identity, roles, projects, code registry, source registry, evidence/claim records, tasks, approvals, audit events, document records, and storage metadata.
-3. **JOSE and CODE 4 workflows:** intake, protocols, discovery, verification, extraction, traceability, discrepancies, review, and quality gates.
-4. **OBE document control:** registration, metadata, version lineage, PDF/Word control, archive handover, retrieval, preservation, and custody acceptance.
-5. **Code-specific modules:** separate active-code workspaces based on verified mandates and approved procedures; preserve framework namespaces.
-6. **Integrations and automation:** Notion, GitHub, approved research services, and other approved providers.
-7. **Validation and release:** security, permission, migration, workflow, traceability, archive, backup/restore, usability, and independent acceptance tests.
+2. **Identity and access:** connect Supabase Auth; reconcile user profiles, roles, permissions, assignments and approval boundaries.
+3. **Existing data integration:** read the current verified institutional entities, versions, agent definitions and approval states; do not hard-code them in the frontend.
+4. **JOSE and CODE 4 workflows:** intake, protocols, discovery, verification, extraction, traceability, discrepancies, review, and quality gates.
+5. **OBE document control:** registration, metadata, version lineage, PDF/Word control, archive handover, retrieval, preservation, and custody acceptance.
+6. **Code-specific modules:** separate active-code workspaces based on verified mandates and approved procedures; preserve framework namespaces.
+7. **Integrations and automation:** Notion, GitHub, approved research services, and other approved providers.
+8. **Validation and release:** security, permission, migration, workflow, traceability, archive, backup/restore, usability, and independent acceptance tests.
 
-## 8. Current implementation facts
+## 10. Current implementation facts
 
 - Supabase BOT-PROGRAM is provisioned and healthy in Mumbai (`ap-south-1`).
-- GitHub repository initialized with project documentation.
-- Relevant MATRIX 1, code, CODE 4, CODE 7, Code 2, and research archive records have been located in Notion.
-- Application code, Supabase application schema, authentication, and row-level security are not yet implemented.
-- Notion live application synchronisation is not yet implemented.
-- Runtime, hosting, and production deployment are not selected or implemented.
+- Initial governance/RBAC and audit/immutability migrations are recorded.
+- Nineteen public application tables were inspected; RLS is enabled on all nineteen.
+- GitHub repository initialized with project documentation, orchestrator and agent contracts.
+- Responsive Next.js interface scaffold, agent catalogue, task-console preview and fail-closed API route committed.
+- Type-check/build CI workflow committed; run outcome not yet verified.
+- Supabase Auth integration, application data reads, Notion synchronisation, AI provider execution, and production deployment are not yet implemented.
