@@ -41,3 +41,18 @@ Copy .env.example to .env.local. Use only a Supabase publishable key in browser-
 ## Governance boundary
 
 The UI catalogue does not activate agents or establish their mandates. Before execution, the server must load the authoritative code record, confirm its exact mandate/version/approval state, authenticate the actor, enforce permissions, record an audit event and apply any required human approval. Draft or unverified mandates remain disabled.
+
+
+## Authentication implementation
+
+Routes:
+- `/login` — email/password sign-in and registration.
+- `/auth/callback` — Supabase PKCE email-confirmation callback.
+- `/auth/signout` — server-side sign-out.
+- `/dashboard` — authenticated account and role-status page.
+
+Supabase SSR clients live in `src/lib/supabase/`; Next.js 15 session refresh and protected-route handling are in `middleware.ts`.
+
+Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in `.env.local` before running locally. Configure the Supabase Auth Site URL and redirect allow-list to include the application origin and `/auth/callback`.
+
+Registration creates or preserves a profile with `account_status = pending`. It does not assign any role. Role assignments and activation require a separately authorised administrator action. The task API verifies identity and active account status but deliberately returns HTTP 501 until per-agent permissions, approved mandates, audit/approval workflows and an AI provider are implemented.
