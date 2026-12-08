@@ -72,3 +72,15 @@ This register separates confirmed project facts, requirements adopted for the so
 - Added a GitHub Actions workflow for type checking and production build. A successful workflow run has not yet been verified.
 - Inspected the existing Supabase project, migration history, public schema and RLS enablement. No database schema was changed during this step.
 - Updated architecture and status documentation. No institutional constitution, code mandate, or approval status was changed.
+
+## Authentication milestone — 2026-12-08
+
+- Added Supabase SSR 0.12.7 and cookie-based browser/server clients to the Next.js 15 application.
+- Added middleware using verified Auth claims to protect the dashboard and refresh sessions.
+- Added email/password registration and sign-in, PKCE confirmation callback, sign-out, and authenticated account dashboard.
+- Reused the existing `user_profiles` and `user_role_assignments` schema and RLS policies; no database schema or policy changes were made.
+- Confirmed the existing `user_profiles.account_status` values are `pending`, `active`, `suspended`, and `closed`, with `pending` as the database default.
+- Confirmed zero Auth users and zero active role assignments at inspection time.
+- New registrations remain pending and receive no roles. First administrator bootstrap remains a separate approval-controlled task.
+- Updated the bot task API to verify identity and active account status, while retaining HTTP 501 to prevent execution before per-agent permission, mandate, audit, approval and model integrations are implemented.
+- Runtime build, email confirmation, sign-in and end-to-end tests remain pending; GitHub Actions result must be checked before calling the milestone tested.
