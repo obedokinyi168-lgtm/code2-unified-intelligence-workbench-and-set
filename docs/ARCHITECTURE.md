@@ -125,3 +125,33 @@ Distinguish primary evidence, secondary evidence, analyst interpretation, automa
 - Responsive Next.js interface scaffold, agent catalogue, task-console preview and fail-closed API route committed.
 - Type-check/build CI workflow committed; run outcome not yet verified.
 - Supabase Auth integration, application data reads, Notion synchronisation, AI provider execution, and production deployment are not yet implemented.
+
+## 11. Supabase authentication and identity implementation
+
+The first authentication milestone is committed under `bot-starter/`:
+
+- `src/lib/supabase/client.ts`: browser client.
+- `src/lib/supabase/server.ts`: request-scoped server client with cookie access.
+- `src/lib/supabase/middleware.ts` and root `middleware.ts`: session refresh through verified JWT claims and protection of `/dashboard` for Next.js 15.
+- `src/app/login/`: email/password sign-in and registration.
+- `src/app/auth/callback/route.ts`: PKCE confirmation-code exchange and profile creation.
+- `src/app/auth/signout/route.ts`: server-side sign-out.
+- `src/app/dashboard/page.tsx`: authenticated profile and role-assignment display.
+- `src/app/api/bot/route.ts`: requires a verified Supabase identity and active account, then remains fail-closed with HTTP 501 until the agent authorisation and execution layers are ready.
+
+The implementation uses the existing `public.user_profiles` table. Its current account-status constraint allows `pending`, `active`, `suspended`, and `closed`; the default is `pending`. Existing RLS policies permit a user to create/read/update their own profile while role assignments are read according to existing policies.
+
+The current database has zero Auth users and zero active role assignments. The application therefore does not bootstrap an administrator, grant roles on signup, or activate accounts automatically. A first platform-owner bootstrap must be handled through a separately authorised and auditable administrative procedure.
+
+Supabase SSR guidance requires cookie-based sessions for Next.js. The implementation uses `getClaims()` to verify claims server-side and in middleware; it does not treat cookie presence or user-editable metadata as authorisation. Publishable keys may be used in the browser; service-role/secret keys must remain server-side and are not required for this milestone.
+
+### Authentication acceptance gates
+
+1. Configure Supabase Auth Site URL and redirect allow-list for local and production origins, including `/auth/callback`.
+2. Configure the application environment with the project URL and publishable key.
+3. Verify registration and email confirmation using a controlled test account.
+4. Verify sign-in, session refresh, protected-route redirect, sign-out, and expired-session behaviour.
+5. Verify that registration creates a `pending` profile and never creates a role assignment.
+6. Verify that pending, suspended, and closed accounts cannot submit operational tasks.
+7. Verify that active status alone does not bypass entity-specific RLS or per-agent permission checks.
+8. Review database policy semantics and run anonymous/authenticated/authorised-role access tests before operational rollout.
