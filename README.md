@@ -57,3 +57,40 @@ The existing Supabase project is active and healthy. Its initial governance/RBAC
 4. Build task intake, audit recording and approval workflows.
 5. Implement JOSE and OBE workflows, then separately configured code workspaces.
 6. Add approved AI provider integration, automated tests, monitoring and controlled deployment.
+
+## Authentication milestone — implementation committed
+
+The first Supabase Auth integration is now in the application source:
+
+- Cookie-based Supabase SSR browser and server clients using `@supabase/ssr` 0.12.7.
+- Next.js 15 middleware refreshes sessions and protects `/dashboard`.
+- Email/password registration and sign-in at `/login`.
+- PKCE confirmation callback at `/auth/callback`.
+- Sign-out route at `/auth/signout`.
+- Account dashboard reads the existing `user_profiles` and `user_role_assignments` tables under their existing RLS policies.
+- New registrations are assigned the database's existing `pending` account status. Registration does not assign roles or privileges.
+- Task API now verifies the Supabase identity and active account before returning its intentional HTTP 501 non-execution response.
+
+## Configure local or hosted environment
+
+Set these variables in the local `.env.local` file or the hosting provider's server environment:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=https://dmqncdikbafplzihvmiq.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=<copy the project's publishable key from Supabase>
+```
+
+Use the publishable key only. Never use a service-role or secret key in browser-exposed configuration or commit secrets to GitHub.
+
+Install and run from the `bot-starter/` directory:
+
+```bash
+npm install
+npm run typecheck
+npm run build
+npm run dev
+```
+
+Open `/login`. Configure the Supabase Auth site URL and redirect allow-list to include the deployed application origin and `/auth/callback`. For local development, include `http://localhost:3000/auth/callback`.
+
+**Important:** No user currently exists in Supabase Auth and no role assignments currently exist. The first registration will remain pending. An authorised institutional administrator must approve activation and assign roles with a documented authority reference. Do not self-assign platform_owner or any MATRIX 1 role through public registration.
