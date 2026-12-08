@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import AuthForm from "./auth-form";
@@ -8,5 +9,9 @@ export default async function LoginPage() {
 
   if (data?.claims?.sub) redirect("/dashboard");
 
-  return <AuthForm />;
+  return (
+    <Suspense fallback={<main className="auth-shell"><section className="auth-card">Loading secure sign-in…</section></main>}>
+      <AuthForm />
+    </Suspense>
+  );
 }
