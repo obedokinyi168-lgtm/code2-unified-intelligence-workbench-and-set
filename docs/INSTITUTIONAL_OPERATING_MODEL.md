@@ -1,0 +1,1 @@
+See the authoritative detailed requirements baseline in the Notion document: BOT PROGRAM — MATRIX 1 and All-Codes Operating Model — Initial Requirements Baseline. This file will be expanded into the version-controlled implementation specification after the source-of-truth inventory and code register reconciliation are complete.
