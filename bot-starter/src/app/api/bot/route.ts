@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { createClient } from "@/lib/supabase/server";
 
 const allowedAgents = new Set([
   "JOSE", "OBE", "CODE_001", "CODE_2", "CODE_4", "CODE_5", "CODE_6", "CODE_7",
@@ -6,8 +7,11 @@ const allowedAgents = new Set([
 ]);
 
 export async function POST(request: Request) {
-  let body: unknown;
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY) {
+    return NextResponse.json({ message: "Authentication service is not configured." }, { status: 503 });
+  }
 
+  let body: unknown;
   try {
     body = await request.json();
   } catch {
@@ -33,13 +37,38 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "Select a recognised workspace." }, { status: 400 });
   }
 
-  // Fail closed: no authenticated actor, mandate lookup, permission check,
-  // approved provider or live agent executor is connected.
+  const supabase = await createClient();
+  const { data: claimsData, error: claimsError } = await supabase.auth.getClaims();
+  const userId = claimsData?.claims?.sub;
+
+  if (claimsError || typeof userId !== "string") {
+    return NextResponse.json({ message: "Sign in before submitting a task." }, { status: 401 });
+  }
+
+  const { data: profile, error: profileError } = await supabase
+    .from("user_profiles")
+    .select("account_status")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  if (profileError) {
+    return NextResponse.json({ message: "Account authorisation could not be verified." }, { status: 503 });
+  }
+
+  if (profile?.account_status !== "active") {
+    return NextResponse.json(
+      { message: "Your account is not active. An authorised administrator must review and activate it." },
+      { status: 403 },
+    );
+  }
+
+  // Deliberately fail closed until per-agent permission checks, mandate/version
+  // verification, audit recording, approval routing and an approved model exist.
   return NextResponse.json(
     {
       status: "not_configured",
       message:
-        "Task received by the preview interface, but not executed. Authentication, verified mandate loading, permissions and an approved AI provider must be connected before agent execution is enabled.",
+        "Your identity and active account were verified. This task was not executed: the selected agent's permissions, approved mandate/version, audit workflow and AI provider are not yet connected.",
     },
     { status: 501 },
   );
