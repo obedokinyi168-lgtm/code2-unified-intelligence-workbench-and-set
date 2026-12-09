@@ -1,6 +1,6 @@
 # BOT PROGRAM — Integration and Plugin Register
 
-**Register version:** 1.0  
+**Register version:** 1.1  
 **Status date:** 9 December 2026  
 **Owner:** BOT PROGRAM technical implementation  
 **Governance boundary:** This register records technical connection state only. It does not grant MATRIX 1, JOSE, OBE, code or agent authority.
@@ -12,16 +12,18 @@
 | GitHub | Connected | Source repository connected to CI/deploy | Source control and reviews |
 | Supabase | Connected | Active database and authentication backend | Identity, RBAC, records, audit |
 | Vercel | Connected | Production deployment available | Hosting and deployment |
-| Notion | Connected | Not registered as a runtime integration | Knowledge/document synchronisation |
-| Gmail | Connected | No server-side mail adapter configured | Potential notifications |
+| Notion | Connected | Not registered as a runtime integration | OBE-approved knowledge/document synchronisation |
+| Gmail | Connected | No server-side mail adapter configured | Optional notifications and correspondence workflows |
 | OpenAI Developers | Connected | No verified runtime API key | Developer guidance; separate from model API credentials |
-| Firecrawl | Authenticated tool connection | No runtime adapter/key verified; current connected Firecrawl credit balance is zero | External research and extraction |
+| Firecrawl | Connected ChatGPT tool | No runtime adapter/key verified; connected Firecrawl credit balance was reported as zero | External research, extraction and source capture |
+| Context7 | Available; connection not confirmed | No runtime adapter | Current developer documentation during implementation |
+| PostHog | Available; connection not confirmed | No runtime adapter or project key | Consent-aware product analytics and error insights |
 
-A ChatGPT connector connection authorises ChatGPT to work with that service in ChatGPT. It does not automatically give the deployed BOT PROGRAM application an OAuth token, API key, webhook, or permission to access the same account.
+A ChatGPT connector connection authorises ChatGPT to work with that service in ChatGPT. It does not automatically give the deployed BOT PROGRAM application an OAuth token, API key, webhook, or permission to access the same account. A plugin being offered for connection is not proof it has been connected.
 
 ## 2. Runtime integration status
 
-Only Supabase is configured as a BOT PROGRAM runtime service. Vercel production currently has the Supabase project URL and publishable key configured for production, preview and development. No other runtime secrets are verified.
+Only Supabase is configured as a BOT PROGRAM runtime service. Vercel production has the Supabase project URL and publishable key configured for production, preview and development. No other runtime secrets are verified.
 
 The Supabase `integration_connections` table is intentionally not populated by the browser. Its current design grants no authenticated user table access; integration credentials and status must be administered through a trusted server-side process. Never store raw API keys in `secret_reference`; store a reference to a managed secret instead.
 
@@ -29,34 +31,33 @@ The Supabase `integration_connections` table is intentionally not populated by t
 |---|---|---|---|
 | Supabase Auth/Database | Sign-in, permissions, task intake, audit | Existing Supabase URL and publishable key; privileged operations remain server-side | Configured |
 | OpenAI API | Approved model inference after governance gates | `AI_PROVIDER`, `OPENAI_API_KEY`, `OPENAI_MODEL` | Not configured / key unverified |
-| Firecrawl | External research, extraction and source capture | `FIRECRAWL_API_KEY` or an approved OAuth service connection | Not configured; connected Firecrawl account reports 0 credits |
+| Firecrawl | External research, extraction and source capture | `FIRECRAWL_API_KEY` or an approved OAuth service connection | Not configured; connected Firecrawl account previously reported 0 credits |
 | Notion API | OBE-approved knowledge and document synchronisation | `NOTION_API_KEY`, `NOTION_PARENT_PAGE_ID` | Not configured |
 | Transactional email | Verification and system notifications | `RESEND_API_KEY`, `EMAIL_FROM` (or another approved mail provider) | Not configured |
 | Error monitoring | Application exceptions and deployment diagnostics | `SENTRY_DSN` | Not configured |
-| Product analytics | Consent-aware usage and reliability metrics | `POSTHOG_KEY`, `POSTHOG_HOST` | Not configured |
+| Product analytics | Consent-aware usage and reliability metrics | `POSTHOG_KEY`, `POSTHOG_HOST` | Not configured; ChatGPT-side PostHog connection not confirmed |
 | Slack / Teams | Optional human notifications and approval alerts | Provider OAuth/bot credentials and explicit channel scopes | Not configured |
 
-These names are planned server-side variables, not evidence that the adapters have been implemented or the credentials created. Do not create empty or dummy secrets in production.
+These names are planned server-side variables, not evidence that adapters have been implemented or credentials created. Do not create empty or dummy secrets in production.
 
-## 3. Recommended implementation order
+## 3. Implementation sequence
 
-1. Finish the first-user authentication and institutional account activation process.
-2. Configure the approved OpenAI API credential through the secure Platform flow and add it to Vercel as an encrypted server-only variable. Do not paste it into chat, GitHub, client code or a `NEXT_PUBLIC_*` variable.
+1. Complete first-user authentication and institutional account activation without granting automatic administrator privileges.
+2. Configure the approved OpenAI API credential through a secure provider flow and add it to Vercel as an encrypted server-only variable. Do not paste it into chat, GitHub, client code or a `NEXT_PUBLIC_*` variable.
 3. Implement a provider-neutral server integration registry that stores secret references, least-privilege scopes, health-check timestamps and connection status. Keep credentials in a managed secret store.
-4. Implement Notion sync for OBE-controlled document workflows, with explicit source ownership and approval metadata.
-5. Implement transactional email for account verification and system notices; sending must be separately authorised.
+4. Implement Notion synchronisation for OBE-controlled document workflows, preserving source ownership, document IDs, approval metadata and OBE custody records.
+5. Implement transactional email for account verification and system notices; sending must be separately authorised and audited.
 6. Add Firecrawl only after the runtime account has usable credits and the integration is approved for the research data it will process.
-7. Add Sentry and consent-aware PostHog telemetry. Add Slack/Teams only if MATRIX 1 requires them for human notifications.
+7. Add Sentry and consent-aware PostHog telemetry. Do not send document contents, credentials, personal research data or confidential institutional records to analytics.
+8. Add Slack/Teams only if MATRIX 1 formally requires them for human notifications.
 
 ## 4. ChatGPT plugin availability notes
 
-The following are ChatGPT-side capabilities, not automatically BOT PROGRAM runtime adapters:
-
-- Already connected for development: GitHub, Supabase, Vercel, Notion, Gmail and OpenAI Developers.
-- Firecrawl tool connection is available, but the current credit balance is zero.
-- Context7 and PostHog have been discovered and previously suggested; neither is confirmed installed. They are optional ChatGPT-side developer documentation and analytics tools.
-- Google Drive and Google Contacts were returned as disabled by administrator and are not currently installable through the available directory.
-- No eligible Sentry or Resend plugin was found in the current plugin search. Their server-side APIs can still be integrated directly after credential setup and implementation.
+- Connected for ChatGPT-side development work: GitHub, Supabase, Vercel, Notion, Gmail and OpenAI Developers.
+- Firecrawl is available as a ChatGPT tool connection; its last reported connected-account credit balance was zero.
+- Context7 and PostHog were offered as additional connections; their connection status is not confirmed. Their absence does not block independent implementation work.
+- Google Drive and Google Contacts were previously returned as disabled by administrator and are not currently installable through the available directory.
+- No eligible Sentry or Resend plugin was found in the plugin search. Their server-side APIs can still be integrated directly after credential setup and implementation.
 - Avoid adding overlapping CRM/project-management plugins merely to increase plugin count. BOT PROGRAM's authoritative task queue and MATRIX 1 governance remain in its own backend.
 
 ## 5. Security and governance rules
@@ -70,6 +71,6 @@ The following are ChatGPT-side capabilities, not automatically BOT PROGRAM runti
 - CODE 4 Version 1.2 remains draft; CODE 3 remains terminated.
 - Agent execution remains disabled until governance, permissions, audit, approval and provider tests pass.
 
-## 6. Release gate
+## 6. Runtime release gate
 
-A provider is not "connected" merely because a plugin is installed in ChatGPT or an environment-variable name appears in a sample file. Mark a runtime connection active only after: credential provisioning; least-privilege scope review; server-side secret storage; successful health check; audit record; negative permission tests; and a production deployment verification.
+A provider is not "connected" merely because a plugin is installed in ChatGPT or an environment-variable name appears in a sample file. Mark a runtime connection active only after credential provisioning; least-privilege scope review; server-side secret storage; successful health check; audit record; negative permission tests; and production deployment verification.
