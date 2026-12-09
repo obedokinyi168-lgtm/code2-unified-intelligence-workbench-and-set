@@ -1,6 +1,6 @@
 # BOT PROGRAM — Integration and Plugin Register
 
-**Register version:** 1.2  
+**Register version:** 1.3  
 **Status date:** 9 December 2026  
 **Owner:** BOT PROGRAM technical implementation  
 **Governance boundary:** This register records technical connection state only. It does not grant MATRIX 1, JOSE, OBE, code or agent authority.
@@ -84,3 +84,27 @@ A provider is not "connected" merely because a plugin is installed in ChatGPT or
 - The application currently has no verified managed-secret-store adapter or verified Supabase service-role runtime secret. Therefore, do not add a browser-write path, do not store provider tokens in this table, and do not claim integration administration is operational.
 - The next engineering gate is to select and configure a managed secret store or a narrowly scoped server-side administrative path, then implement an audited integration-management service that checks the actor's active `integration.configure` permission and entity scope before any registry mutation. Add negative tests proving ordinary users and cross-entity actors cannot view or alter connections.
 - Until that gate is satisfied, keep provider entries unconfigured and agent execution disabled.
+
+
+## 8. Notion runtime preflight — implementation committed 9 December 2026
+
+A limited, read-only Notion adapter has now been added to the BOT PROGRAM application source:
+
+- Server-side module: `bot-starter/src/lib/integrations/notion.ts`.
+- Authenticated health endpoint: `GET /api/integrations/notion/health`.
+- The adapter uses Notion API version `2026-03-11`, validates `NOTION_API_KEY` through `GET /v1/users/me`, and verifies access to `NOTION_PARENT_PAGE_ID` through `GET /v1/pages/{page_id}`.
+- The endpoint requires a valid Supabase session and an application profile with `account_status = active`. It returns only connection state and verification metadata. It does not return the token, page content, or provider identity data.
+- The adapter is read-only. It does not create pages, read document bodies, alter permissions, write to Notion, or copy documents into Supabase.
+
+**Live runtime state remains NOT CONFIGURED.** The Vercel project currently has only the two Supabase environment variables; neither `NOTION_API_KEY` nor `NOTION_PARENT_PAGE_ID` is provisioned. The Supabase `integration_connections` table contains zero records. The database check found one confirmed Auth identity but zero application profiles and zero active role assignments. Therefore the new health endpoint is deliberately inaccessible until an institutionally approved active application account exists. The Notion API credential and target-page access have not been tested.
+
+### Required activation sequence
+
+1. Create a Notion internal integration in the intended Notion workspace with read-content capability only for this initial stage.
+2. Share only the designated BOT PROGRAM/OBE parent page with that integration. Do not grant access to the whole workspace unless separately authorised.
+3. Add `NOTION_API_KEY` to the Vercel project as an encrypted server-only environment variable. Add the chosen page UUID as `NOTION_PARENT_PAGE_ID`; the page ID is an identifier, not a secret.
+4. Configure Preview first, then Production after the preview health check succeeds. Do not expose either variable through a `NEXT_PUBLIC_*` name.
+5. Use an active application account to call `/api/integrations/notion/health`. A `connected_read_only` result is the acceptance evidence for this preflight.
+6. Only after source ownership, OBE custody rules, actor permissions and audit requirements are verified should a separate read-only document-ingestion or write/synchronisation workflow be designed and approved.
+
+Until these gates are complete, Notion must remain marked unconfigured in the runtime register. The ChatGPT Notion connection is separate from the deployed application's Notion API credential and does not populate Vercel environment variables.

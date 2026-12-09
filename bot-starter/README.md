@@ -30,7 +30,7 @@ Run locally from `bot-starter/`:
 
 ## Runtime status
 
-Supabase is the only verified application runtime integration. GitHub and Vercel are connected for source control and deployment. ChatGPT-side connections to Notion, Gmail, Firecrawl and OpenAI Developers do not automatically authorise the deployed application to use those accounts.
+Supabase is the only verified application runtime integration. GitHub and Vercel are connected for source control and deployment. A server-side, read-only Notion connectivity preflight and authenticated health endpoint are now implemented in source; the Notion runtime remains unconfigured until its encrypted API token, designated parent-page ID and approved application account are provisioned. ChatGPT-side connections to Notion, Gmail, Firecrawl and OpenAI Developers do not automatically authorise the deployed application to use those accounts.
 
 Latest recorded verification on 9 December 2026: the GitHub Actions core-app workflow completed successfully for the production source commit, and the Vercel production deployment was reported READY. This verifies type checking/build and deployment status only; it does not establish that signup has completed, that an authorised user exists, or that AI execution is operational.
 
@@ -53,6 +53,6 @@ MATRIX 1, JOSE, OBE and each originating system retain their mandates and approv
 - Complete first-user signup and email confirmation; keep the account pending until authorised activation and documented role assignment.
 - Run automated negative-permission, cross-entity, lifecycle/version and audit-immutability tests.
 - Provision approved provider credentials and implement their server-side adapters.
-- Implement OBE document archive and human approval routing.
+- Configure and verify the Notion read-only preflight, then implement OBE document ingestion/archive and human approval routing as a separately permissioned, audited stage.
 - Enable agent orchestration only after governance and security tests pass.
 - Complete native mobile packaging; current mobile support is responsive web.

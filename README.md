@@ -33,11 +33,11 @@ The existing Supabase project is active and healthy. Its initial governance/RBAC
 
 - Responsive dashboard, navigation, agent catalogue and task-console preview are committed under `bot-starter/`.
 - Supabase SSR authentication routes are implemented: registration/sign-in, PKCE callback, session refresh, sign-out and protected dashboard.
-- The task API verifies identity and active account status, then deliberately fails closed with HTTP 501 until mandate, per-agent permission, audit/approval and AI-provider execution controls are implemented.
+- The task API verifies identity and records a queued work item through a governed database function only when the actor has an active account and scoped work-creation permission. It does not execute an AI agent.
 - GitHub Actions workflow `BOT PROGRAM core app checks` is active; run 17 for the production commit completed successfully.
 - Vercel production deployment is `READY` at `https://bot-program-bi7gd0khb-obedinyi168-4600.vercel.app`.
-- Supabase Auth currently has zero users; `user_profiles` and `user_role_assignments` are empty. The application integration table has no registered service connections.
-- Notion synchronisation, live operational task execution, approved AI provider runtime, automated security/integration tests and native mobile packaging remain pending.
+- Supabase Auth currently has one confirmed authentication identity; `user_profiles` and `user_role_assignments` are empty, so no active application account or role assignment is established. The application integration table has no registered service connections.
+- Notion runtime credentials and page access, live document synchronisation, live operational task execution, approved AI provider runtime, automated security/integration tests and native mobile packaging remain pending. A read-only Notion connectivity preflight is implemented in source but is not yet configured or live-tested.
 
 ## Engineering and governance principles
 
