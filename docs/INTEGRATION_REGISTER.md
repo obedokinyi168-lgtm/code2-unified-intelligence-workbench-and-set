@@ -1,6 +1,6 @@
 # BOT PROGRAM — Integration and Plugin Register
 
-**Register version:** 1.1  
+**Register version:** 1.2  
 **Status date:** 9 December 2026  
 **Owner:** BOT PROGRAM technical implementation  
 **Governance boundary:** This register records technical connection state only. It does not grant MATRIX 1, JOSE, OBE, code or agent authority.
@@ -74,3 +74,13 @@ These names are planned server-side variables, not evidence that adapters have b
 ## 6. Runtime release gate
 
 A provider is not "connected" merely because a plugin is installed in ChatGPT or an environment-variable name appears in a sample file. Mark a runtime connection active only after credential provisioning; least-privilege scope review; server-side secret storage; successful health check; audit record; negative permission tests; and production deployment verification.
+
+## 7. Verified implementation findings — 9 December 2026
+
+- Production deployment for commit `e194f56eaf3335ed50eca4e4c0c64c5c4b329932` reached Vercel state `READY`. The production alias `https://bot-program-eta.vercel.app` is attached to that deployment.
+- The database contains an `integration_connections` table with provider key, display name, optional entity scope, status, secret reference, scopes and last verification timestamp. It does not contain a raw-secret column.
+- The current `integration_connections_backend_only` RLS policy denies all table operations to the `authenticated` role (`USING false`, `WITH CHECK false`). This is a security boundary and must not be weakened to make a browser settings page work.
+- The RBAC catalogue contains `integration.configure` for `platform_admin` and `platform_owner`. That permission does not by itself bypass the table's RLS policy.
+- The application currently has no verified managed-secret-store adapter or verified Supabase service-role runtime secret. Therefore, do not add a browser-write path, do not store provider tokens in this table, and do not claim integration administration is operational.
+- The next engineering gate is to select and configure a managed secret store or a narrowly scoped server-side administrative path, then implement an audited integration-management service that checks the actor's active `integration.configure` permission and entity scope before any registry mutation. Add negative tests proving ordinary users and cross-entity actors cannot view or alter connections.
+- Until that gate is satisfied, keep provider entries unconfigured and agent execution disabled.
