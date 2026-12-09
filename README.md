@@ -25,19 +25,22 @@ Never invent a missing code title or mandate, silently renumber or rename a code
 - Supabase region: Mumbai (`ap-south-1`)
 - GitHub repository: `obedokinyi168-lgtm/code2-unified-intelligence-workbench-and-set`
 - Default branch: `main`
+- Vercel project: `bot-program`
 - Web application: Next.js App Router, React and TypeScript under `bot-starter/`
 
-The existing Supabase project is active and healthy. Its initial governance/RBAC and audit/immutability migrations are present. The public schema contains 19 application tables; row-level security is enabled on all 19. This is an inspected baseline, not a claim that every policy has passed application-level security testing.
+The Supabase project is active and healthy. The public schema contains 19 application tables; RLS is enabled on all 19. This is an inspected baseline, not a claim that every policy has passed application-level security testing.
 
 ## Current application status
 
-- Responsive dashboard, navigation, agent catalogue and task-console preview are committed under `bot-starter/`.
+- Responsive dashboard, navigation, agent catalogue and task console are committed under `bot-starter/`.
 - Supabase SSR authentication routes are implemented: registration/sign-in, PKCE callback, session refresh, sign-out and protected dashboard.
-- The task API verifies identity and records a queued work item through a governed database function only when the actor has an active account and scoped work-creation permission. It does not execute an AI agent.
-- GitHub Actions workflow `BOT PROGRAM core app checks` is active; run 17 for the production commit completed successfully.
-- Vercel production deployment is `READY` at `https://bot-program-bi7gd0khb-obedinyi168-4600.vercel.app`.
-- Supabase Auth currently has one confirmed authentication identity; `user_profiles` and `user_role_assignments` are empty, so no active application account or role assignment is established. The application integration table has no registered service connections.
-- Notion runtime credentials and page access, live document synchronisation, live operational task execution, approved AI provider runtime, automated security/integration tests and native mobile packaging remain pending. A read-only Notion connectivity preflight is implemented in source but is not yet configured or live-tested.
+- The task API verifies identity and calls a governed database function to record a queued work item only when the actor has an active account and scoped work-creation permission. It does not execute an AI agent.
+- GitHub Actions workflow `BOT PROGRAM core app checks` is configured for type-checking and production build.
+- The Vercel project is Git-linked to the repository and production branch `main`.
+- Supabase Auth currently has 2 user accounts and 2 corresponding profiles: 1 active profile and 1 pending profile. There are 0 active role assignments, so no account has been appointed to an application role.
+- An Auth database trigger now provisions a default pending profile for every new Auth user and backfills profiles for existing users. It does not grant roles.
+- 17 agent definitions are registered and all 17 remain disabled. No agent execution is enabled.
+- Notion runtime credentials and page access, live document synchronisation, approved AI provider runtime, automated security/integration tests and native mobile packaging remain pending.
 
 ## Engineering and governance principles
 
@@ -54,25 +57,23 @@ The existing Supabase project is active and healthy. Its initial governance/RBAC
 
 ## Next implementation sequence
 
-1. Reconcile authoritative Notion records, constitutions, code registers, operating procedures, and archives.
-2. Connect Supabase Auth and implement secure session handling.
-3. Read the existing verified entity, role, permission and agent registry through authenticated server-side services.
-4. Build task intake, audit recording and approval workflows.
-5. Implement JOSE and OBE workflows, then separately configured code workspaces.
-6. Add approved AI provider integration, automated tests, monitoring and controlled deployment.
+1. Complete a controlled live registration, confirmation and session test; preserve pending status until documented authority permits activation and role assignment.
+2. Add pgTAP and multi-user tests for profile, role, RLS, lifecycle/version, audit and cross-entity controls.
+3. Reconcile authoritative Notion records, constitutions, code registers, operating procedures and archives.
+4. Implement approval routing and OBE document registration, archive and custody workflows.
+5. Configure authorised server-side integrations and an approved AI provider.
+6. Enable agent orchestration only after governance and security acceptance gates pass; complete monitoring and native mobile packaging.
 
-## Authentication milestone — implementation committed
+## Authentication and account provisioning
 
-The first Supabase Auth integration is now in the application source:
-
-- Cookie-based Supabase SSR browser and server clients using `@supabase/ssr` 0.12.7.
+- Cookie-based Supabase SSR browser and server clients use `@supabase/ssr` 0.12.7.
 - Next.js 15 middleware refreshes sessions and protects `/dashboard`.
-- Email/password registration and sign-in at `/login`.
-- PKCE confirmation callback at `/auth/callback`.
-- Sign-out route at `/auth/signout`.
-- Account dashboard reads the existing `user_profiles` and `user_role_assignments` tables under their existing RLS policies.
-- New registrations are assigned the database's existing `pending` account status. Registration does not assign roles or privileges.
-- Task API now verifies the Supabase identity and active account before returning its intentional HTTP 501 non-execution response.
+- Email/password registration and sign-in are available at `/login`.
+- PKCE confirmation callback is at `/auth/callback`; sign-out route is at `/auth/signout`.
+- The dashboard reads `user_profiles` and `user_role_assignments` under their RLS policies.
+- New users receive a `pending` profile. Registration does not assign roles or privileges.
+- The database trigger is implemented by migration `20261209181936_auto_provision_user_profiles_on_auth_signup`, stored in `supabase/migrations/`.
+- The governed task API writes a queued work item and audit event when all server-side permission and lifecycle checks pass. It never starts an agent.
 
 ## Configure local or hosted environment
 
@@ -96,4 +97,10 @@ npm run dev
 
 Open `/login`. Configure the Supabase Auth site URL and redirect allow-list to include the deployed application origin and `/auth/callback`. For local development, include `http://localhost:3000/auth/callback`.
 
-**Important:** No user currently exists in Supabase Auth and no role assignments currently exist. The first registration will remain pending. An authorised institutional administrator must approve activation and assign roles with a documented authority reference. Do not self-assign platform_owner or any MATRIX 1 role through public registration.
+**Important:** No user-role assignments currently exist. A pending profile must not be activated and no role may be assigned without a competent authority and documented appointment/authority reference. Do not self-assign `platform_owner` or any MATRIX 1 role through public registration.
+
+## Security-plan limitation
+
+Supabase reports leaked-password protection as disabled. Supabase documents this service-side feature as available on Pro and above; this project’s organization is currently on the Free plan. This warning remains open unless the plan is upgraded and the Auth setting is enabled. No database SQL or application release can independently switch on the provider-level setting.
+
+See `docs/IMPLEMENTATION_STATUS.md` for the latest verified implementation state and outstanding release gates.
