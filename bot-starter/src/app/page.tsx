@@ -22,7 +22,7 @@ export default function HomePage() {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "system",
-      text: "BOT PROGRAM interface is ready. AI execution, user authentication and institutional integrations are not connected yet. No task has been submitted to an agent.",
+      text: "BOT PROGRAM task intake is available for authenticated users with approved workspace permissions. Tasks are queued for human-managed work. AI agent execution remains disabled.",
     },
   ]);
   const [sending, setSending] = useState(false);
@@ -47,10 +47,13 @@ export default function HomePage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message, requestedAgent: selectedAgent }),
       });
-      const result = (await response.json()) as { message?: string };
+      const result = (await response.json()) as { message?: string; workItem?: { workItemId?: string; versionLabel?: string } };
+      const detail = result.workItem?.workItemId
+        ? ` Work item: ${result.workItem.workItemId}.${result.workItem.versionLabel ? ` Approved baseline: ${result.workItem.versionLabel}.` : ""}`
+        : "";
       setMessages((current) => [
         ...current,
-        { role: "system", text: result.message ?? "The bot service is not configured." },
+        { role: "system", text: (result.message ?? "The task service is not configured.") + detail },
       ]);
     } catch {
       setMessages((current) => [
@@ -83,8 +86,8 @@ export default function HomePage() {
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <span className="status-dot" /> Development interface
-          <small>Version 0.1 · Not deployed</small>
+          <span className="status-dot" /> Production service
+          <small>Version 0.3 · Governed task intake</small>
         </div>
       </aside>
 
@@ -92,7 +95,7 @@ export default function HomePage() {
         <header className="topbar">
           <div className="breadcrumb">BOT PROGRAM <span>/</span> {activeSection}</div>
           <div className="topbar-right">
-            <span className="environment">DEVELOPMENT</span>
+            <span className="environment">PRODUCTION</span>
             <div className="avatar" aria-label="User profile">U</div>
           </div>
         </header>
@@ -108,7 +111,7 @@ export default function HomePage() {
           </div>
 
           <div className="notice">
-            <strong>Build status:</strong> Interface scaffold only. Authentication, database access, AI execution and agent permissions must be configured and tested before operational use.
+            <strong>Operational boundary:</strong> Authenticated task intake is permission-gated and recorded in the audit trail. Tasks remain queued; no AI agent executes them. Institutional mandates, approvals and code status remain under MATRIX 1 governance.
           </div>
 
           <div className="metrics-grid">
@@ -120,7 +123,7 @@ export default function HomePage() {
 
           <div className="work-grid">
             <section className="panel agent-panel">
-              <div className="panel-heading"><div><p className="eyebrow">SPECIALIST ROUTING</p><h2>Agent directory</h2></div><span className="tag">Catalogue only</span></div>
+              <div className="panel-heading"><div><p className="eyebrow">SPECIALIST ROUTING</p><h2>Workspace directory</h2></div><span className="tag">Registry-gated</span></div>
               <div className="agent-list">
                 {agentCatalog.map((agent) => (
                   <button
@@ -131,14 +134,14 @@ export default function HomePage() {
                   >
                     <span className="agent-symbol">{agent.id === "JOSE" ? "J" : agent.id === "OBE" ? "O" : agent.name.startsWith("Framework") ? "F" : "C"}</span>
                     <span className="agent-copy"><strong>{agent.name}</strong><small>{agent.responsibility}</small></span>
-                    <span className="agent-state">Not enabled</span>
+                    <span className="agent-state">Intake gated</span>
                   </button>
                 ))}
               </div>
             </section>
 
             <section className="panel chat-panel">
-              <div className="panel-heading"><div><p className="eyebrow">WORK INTAKE</p><h2>Task console</h2></div><span className="tag muted">Preview</span></div>
+              <div className="panel-heading"><div><p className="eyebrow">WORK INTAKE</p><h2>Task console</h2></div><span className="tag muted">Human-managed queue</span></div>
               <label className="field-label" htmlFor="agent-select">Requested workspace</label>
               <select id="agent-select" value={selectedAgent} onChange={(event) => setSelectedAgent(event.target.value as AgentKey)}>
                 {agentCatalog.map((agent) => <option key={agent.id} value={agent.id}>{agent.name}</option>)}
@@ -155,12 +158,13 @@ export default function HomePage() {
               <form className="composer" onSubmit={submitMessage}>
                 <textarea
                   aria-label="Describe a task"
-                  placeholder="Describe the task you want the selected workspace to handle…"
+                  placeholder="Describe the task you want to place in the selected workspace queue…"
                   value={prompt}
                   onChange={(event) => setPrompt(event.target.value)}
                   rows={3}
+                  maxLength={12000}
                 />
-                <div className="composer-footer"><small>Preview only · No agent execution</small><button type="submit" disabled={!prompt.trim() || sending}>{sending ? "Checking…" : "Submit task"}</button></div>
+                <div className="composer-footer"><small>Permission checked · Audit recorded · No agent execution</small><button type="submit" disabled={!prompt.trim() || sending}>{sending ? "Checking…" : "Queue task"}</button></div>
               </form>
             </section>
           </div>
@@ -170,11 +174,11 @@ export default function HomePage() {
             <div className="governance-grid">
               <div><strong>JOSE</strong><p>Investigation and evidence intelligence.</p></div>
               <div><strong>OBE</strong><p>Central information and document custody; originating systems retain ownership and approval.</p></div>
-              <div><strong>Code authority</strong><p>Each code's mandate, version and approval status must be verified before activation.</p></div>
+              <div><strong>Code authority</strong><p>Each code's mandate, version and approval status must be verified before intake.</p></div>
               <div><strong>Human approval</strong><p>Reserved institutional decisions cannot be made by automated agents.</p></div>
             </div>
           </section>
-          <footer>BOT PROGRAM · MATRIX 1 support platform · Development build</footer>
+          <footer>BOT PROGRAM · MATRIX 1 support platform · Governed task intake build</footer>
         </div>
       </section>
     </main>
