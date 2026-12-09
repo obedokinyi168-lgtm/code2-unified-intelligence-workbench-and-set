@@ -32,6 +32,8 @@ Run locally from `bot-starter/`:
 
 Supabase is the only verified application runtime integration. GitHub and Vercel are connected for source control and deployment. ChatGPT-side connections to Notion, Gmail, Firecrawl and OpenAI Developers do not automatically authorise the deployed application to use those accounts.
 
+Latest recorded verification on 9 December 2026: the GitHub Actions core-app workflow completed successfully for the production source commit, and the Vercel production deployment was reported READY. This verifies type checking/build and deployment status only; it does not establish that signup has completed, that an authorised user exists, or that AI execution is operational.
+
 See [Integration and Plugin Register](../docs/INTEGRATION_REGISTER.md) for connection status, intended adapters, required server-side variables and release gates.
 
 ## Environment variables
@@ -48,8 +50,7 @@ MATRIX 1, JOSE, OBE and each originating system retain their mandates and approv
 
 ## Remaining release gates
 
-- Complete first-user signup and email confirmation.
-- Obtain authorised activation and documented role assignment.
+- Complete first-user signup and email confirmation; keep the account pending until authorised activation and documented role assignment.
 - Run automated negative-permission, cross-entity, lifecycle/version and audit-immutability tests.
 - Provision approved provider credentials and implement their server-side adapters.
 - Implement OBE document archive and human approval routing.
