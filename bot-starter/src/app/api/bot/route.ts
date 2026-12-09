@@ -1,10 +1,19 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 
-const allowedAgents = new Set([
-  "JOSE", "OBE", "CODE_001", "CODE_2", "CODE_4", "CODE_5", "CODE_6", "CODE_7",
-  "FRAMEWORK_A", "FRAMEWORK_B", "FRAMEWORK_C",
-]);
+const workspaceEntityKeys: Record<string, string> = {
+  JOSE: "JOSE",
+  OBE: "OBE",
+  CODE_001: "CODE-001",
+  CODE_2: "CODE-2",
+  CODE_4: "CODE-4",
+  CODE_5: "CODE-5",
+  CODE_6: "CODE-6",
+  CODE_7: "CODE-7",
+  FRAMEWORK_A: "FRAMEWORK-A",
+  FRAMEWORK_B: "FRAMEWORK-B",
+  FRAMEWORK_C: "FRAMEWORK-C",
+};
 
 export async function POST(request: Request) {
   if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY) {
@@ -23,9 +32,13 @@ export async function POST(request: Request) {
     body === null ||
     !("message" in body) ||
     typeof body.message !== "string" ||
-    !body.message.trim()
+    !body.message.trim() ||
+    body.message.length > 12000
   ) {
-    return NextResponse.json({ message: "A non-empty task message is required." }, { status: 400 });
+    return NextResponse.json(
+      { message: "Enter a task message between 1 and 12000 characters." },
+      { status: 400 },
+    );
   }
 
   const requestedAgent =
@@ -33,7 +46,8 @@ export async function POST(request: Request) {
       ? body.requestedAgent
       : "";
 
-  if (!allowedAgents.has(requestedAgent)) {
+  const entityKey = workspaceEntityKeys[requestedAgent];
+  if (!entityKey) {
     return NextResponse.json({ message: "Select a recognised workspace." }, { status: 400 });
   }
 
@@ -45,31 +59,34 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "Sign in before submitting a task." }, { status: 401 });
   }
 
-  const { data: profile, error: profileError } = await supabase
-    .from("user_profiles")
-    .select("account_status")
-    .eq("user_id", userId)
-    .maybeSingle();
+  const { data, error } = await supabase.rpc("create_bot_work_item", {
+    p_entity_key: entityKey,
+    p_message: body.message.trim(),
+  });
 
-  if (profileError) {
-    return NextResponse.json({ message: "Account authorisation could not be verified." }, { status: 503 });
-  }
-
-  if (profile?.account_status !== "active") {
+  if (error) {
+    const statusByCode: Record<string, number> = {
+      "28000": 401,
+      "42501": 403,
+      "55000": 409,
+      "22023": 400,
+    };
+    const status = statusByCode[error.code ?? ""] ?? 503;
+    const messageByCode: Record<string, string> = {
+      "28000": "Sign in before submitting a task.",
+      "42501": "Your account is pending or does not have task-creation permission for this workspace.",
+      "55000": "This workspace is not currently eligible for task intake. Its mandate or approved version must be verified first.",
+      "22023": "The task message is invalid or exceeds the permitted length.",
+    };
     return NextResponse.json(
-      { message: "Your account is not active. An authorised administrator must review and activate it." },
-      { status: 403 },
+      { message: messageByCode[error.code ?? ""] ?? "The task could not be recorded. No agent was executed." },
+      { status },
     );
   }
 
-  // Deliberately fail closed until per-agent permission checks, mandate/version
-  // verification, audit recording, approval routing and an approved model exist.
-  return NextResponse.json(
-    {
-      status: "not_configured",
-      message:
-        "Your identity and active account were verified. This task was not executed: the selected agent's permissions, approved mandate/version, audit workflow and AI provider are not yet connected.",
-    },
-    { status: 501 },
-  );
+  return NextResponse.json({
+    status: "queued",
+    workItem: data,
+    message: "Task recorded in the authorised workspace queue. It has not been sent to an AI agent or executed.",
+  });
 }
