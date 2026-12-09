@@ -13,14 +13,18 @@
 - Integration connection table has no authenticated table grants and a deny-all authenticated policy.
 - Audit SELECT is scope-controlled; UPDATE/DELETE are rejected by a database trigger.
 - Supabase security advisor returned no current security lint findings after hardening.
-- Role matrix, database model and audit hardening documents committed to GitHub.
+- Governed task intake database function `public.create_bot_work_item(text,text)` applied. It requires an authenticated active account and scoped `work.create` permission, checks entity lifecycle and an approved/adopted version where version records exist, writes a queued work item and its audit event atomically, and never invokes an agent.
+- The bot API at `POST /api/bot` now calls the governed task-intake function. The browser cannot set actor identity, task status, priority, entity UUID, assignment, role, or approval fields.
+- Production UI now describes the actual task-intake boundary and explicitly states that AI execution remains disabled.
+- Role matrix, database model, audit hardening and task-intake contract documents committed to GitHub.
 
 ## Not yet completed
 - Supabase Auth signup/sign-in, PKCE callback, cookie-based SSR session refresh, sign-out and protected dashboard routes are implemented in `bot-starter/`.
-- Supabase Auth currently contains zero users; `user_profiles` and `user_role_assignments` each contain zero rows. No platform owner or institutional officer has been assigned.
-- The task API verifies the Supabase identity and active account status but intentionally returns HTTP 501; no operational agent execution is enabled.
-- The Vercel production deployment is READY at `https://bot-program-bi7gd0khb-obedinyi168-4600.vercel.app`.
-- GitHub Actions workflow `BOT PROGRAM core app checks` is active; run 17 for commit `1b9d0572331e5509dbb5b448a1b8e3d41c928cfe` completed successfully.
+- Supabase Auth currently contains zero users; `user_profiles` and `user_role_assignments` each contain zero rows at the last verified database check. No platform owner or institutional officer has been assigned.
+- No authenticated authorised user can currently submit a task until first-user registration, account activation and documented role assignment are completed.
+- No operational agent execution is enabled. The task intake function only queues human-managed work.
+- Vercel production deployment must be rechecked after the latest application-code commit.
+- GitHub Actions typecheck and production build must pass for the latest application-code commit.
 - Vercel environment variables for the Supabase URL and publishable key are configured; an AI runtime key is not confirmed configured.
 - The Supabase `integration_connections` table is empty. Notion and other external services are not yet registered as application integrations.
 - No pgTAP suite or full multi-user integration/security tests have been run.
@@ -28,13 +32,12 @@
 - GitHub is the current editable source for implementation documents; Notion synchronisation remains pending.
 
 ## Important qualification
-The zero-row smoke test confirms default-deny for an authenticated user without role assignments in the tested tables. It does not prove every role combination, approval workflow, referral lifecycle or backend service path. Those require dedicated automated tests.
+The database function is security-definer code. Its public execute privilege is revoked from PUBLIC and anon and granted only to authenticated users; it independently checks `auth.uid()`, active account status, scoped permission and entity/version status before writing. The task row and audit row are created in one transaction. This does not prove every role combination, approval workflow, referral lifecycle or backend service path; dedicated automated tests remain required.
 
 ## Next work
 1. Complete a controlled first-user registration and email-confirmation test; keep the account pending until an authorised administrator approves activation and assigns a role with documented authority.
-2. Build server-side mandate/version and per-agent permission checks against the existing registry.
-3. Implement task intake persistence, audit recording and human approval routing.
-4. Register integrations through server-side credential storage; connect Notion and an approved AI provider without exposing secrets.
-5. Add pgTAP and multi-user integration tests for scope isolation, approval separation, audit immutability and integration secrecy.
-6. Implement the orchestrator only after the access-control and agent-routing contracts pass tests.
-7. Complete OBE document storage/archive workflows, monitoring and mobile packaging.
+2. Add pgTAP and multi-user integration tests for pending accounts, missing/expired/revoked roles, cross-entity isolation, lifecycle/version gates, audit atomicity and append-only behaviour.
+3. Register integrations through server-side credential storage; connect Notion and an approved AI provider without exposing secrets.
+4. Implement human approval routing and OBE document storage/archive workflows.
+5. Implement the orchestrator only after access-control, mandate/version and approval contracts pass tests.
+6. Complete monitoring and native mobile packaging.
