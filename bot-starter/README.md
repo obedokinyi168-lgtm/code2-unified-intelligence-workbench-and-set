@@ -1,6 +1,6 @@
 # BOT PROGRAM — Core Application
 
-This is the first responsive Next.js interface scaffold for BOT PROGRAM. It is a development preview, not an operational AI system.
+This is the responsive Next.js web application for BOT PROGRAM. Authentication is implemented and deployed; operational agent execution remains disabled until the governance, permissions, audit, integration and AI runtime gates are completed.
 
 ## Requirements
 
@@ -26,13 +26,13 @@ This is the first responsive Next.js interface scaffold for BOT PROGRAM. It is a
 
 ## Not yet implemented
 
-- Supabase authentication or database connectivity
-- Role and permission enforcement
-- Approved mandate registry lookup
-- AI provider integration and real agent execution
-- Notion synchronisation
+- Per-agent role/permission enforcement and verified mandate/version checks
+- Task intake persistence, audit trail and human approval routing
+- Approved AI provider runtime and real agent execution
+- Notion synchronisation and service-connection registry
 - File/document storage and OBE archive workflows
-- Automated tests, production deployment and mobile app packaging
+- Automated database/security/integration test suites
+- Native mobile packaging (the responsive web interface supports mobile browsers)
 
 ## Environment variables
 
