@@ -60,7 +60,7 @@ These states are not interchangeable.
 - Stage 1 — Constitutional record and master register: initiated.
 - Stage 2 — Reconcile legacy repository documentation and source records: pending.
 - Stage 3 — Constituent-by-constituent integration audit: pending.
-- Stage 4 — MK central governance instruments and appointments: pending.
+- Stage 4 — MK central governance instruments and appointments: governance structure V1.0 draft prepared and committed; formal adoption, appointments and operational establishment pending.
 - Stage 5 — Universal Research Framework V1.0: pending.
 - Stage 6 — Ethics, quality and independent review procedures: pending.
 - Stage 7 — Digital and archival implementation verification: pending.
@@ -73,3 +73,4 @@ The pre-existing BOT PROGRAM documentation contains older statements describing 
 - 2026-12-12: MK Constitution V1.0 ratified by explicit user decision, Articles 1–21 and Schedules I–VIII.
 - 2026-12-12: MK constitutional implementation authorized.
 - 2026-12-12: Initial master governance and integration register established as a controlled baseline.
+- 2026-12-12: MK Central Governance and Organizational Structure V1.0 draft committed at `docs/MK/CENTRAL_GOVERNANCE_AND_ORGANIZATIONAL_STRUCTURE_V1.0_DRAFT.md`; this is a draft, not a ratified instrument or evidence of appointments.
