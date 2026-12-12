@@ -104,3 +104,10 @@ Open `/login`. Configure the Supabase Auth site URL and redirect allow-list to i
 Supabase reports leaked-password protection as disabled. Supabase documents this service-side feature as available on Pro and above; this project’s organization is currently on the Free plan. This warning remains open unless the plan is upgraded and the Auth setting is enabled. No database SQL or application release can independently switch on the provider-level setting.
 
 See `docs/IMPLEMENTATION_STATUS.md` for the latest verified implementation state and outstanding release gates.
+
+
+## Full system integration programme
+
+The federated Full System Integration Programme is documented in [docs/FULL_SYSTEM_INTEGRATION_PROGRAM.md](docs/FULL_SYSTEM_INTEGRATION_PROGRAM.md). It defines the integration scope, independence safeguards, target architecture, technical workstreams, 15 implementation stages, acceptance evidence, risks and change control.
+
+Integration means explicitly authorised interoperability. It does not merge systems, transfer ownership, grant automatic access, alter constitutional authority or certify operational completion. Each stage requires documented evidence and review before its status can be advanced.
