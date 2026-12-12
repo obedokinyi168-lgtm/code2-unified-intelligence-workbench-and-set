@@ -1,0 +1,97 @@
+# MK Master Governance and Integration Register
+**Register ID:** MK-MGIR-001  
+**Version:** 1.1  
+**Control date:** 12 December 2026  
+**Authority:** MK Constitution V1.0 (ratified)  
+**Status:** Controlled revision; implementation and integration verification remain in progress.  
+**Supersedes:** V1.0 as the current register view; V1.0 is retained as historical baseline.
+
+## 1. Governing rule
+All existing and future MATRIX systems, codes, frameworks and research units operate under MK. Constituent systems retain their distinct mandates, internal structures, source records, version histories and delegated operational autonomy. The former fully independent governance model is superseded by MK's supreme authority. No historical record is deleted or silently rewritten.
+
+## 2. Constituent system directory
+This directory reflects the latest user-approved project mapping. Where the exact charter, version or operational evidence has not been rechecked, the entry is marked for verification.
+
+| Constituent | Mandate / identity | Governance relationship | Implementation evidence status |
+|---|---|---|---|
+| MATRIX 1 | Business, Economics, Finance and Digital Economy Research System (former CODE 6) | Under MK | Identity established in project directory; operational audit required |
+| MATRIX 2 | Content Research, Development and Knowledge Production System | Under MK | V2 implementation directed; verify delivered artifacts and operations |
+| MATRIX 3 | Geographical Research System (former CODE 8) | Under MK | 20 divisions approved in principle; constitutional ratification and implementation require verification |
+| MATRIX 4 | Research Operations Framework (former CODE 7) | Under MK | Prior establishment/mobilization records; reconcile with latest charter and implementation evidence |
+| MATRIX 5 | Technical Research System (former CODE 002) | Under MK | Version audit and activation requested; verify current version and implementation |
+| MATRIX 6 | Academic Research System (former CODE 001) | Under MK | Version audit and activation requested; verify current version and implementation |
+| MATRIX 7 | Theory Development, Knowledge Innovation and Discipline Formation System (former CODE 5) | Under MK | Approved system in project directory; verify charter, 15 divisions and implementation status |
+| MATRIX 8 | Universal Knowledge System | Under MK | Constitution V1.0 ratified 12 December 2026; operational implementation not implied |
+| OBEJOSEMATRIX | Independent Research Investigation, Intelligence and Archival System | Under MK | JOSE investigation and OBE archival functions retained; audit and integration required |
+
+## 3. Specialist functional assignments
+- JOSE: investigation, source verification, evidence assessment, analysis and research intelligence.
+- OBE: document registration, classification, preservation, version control, retrieval and archival audit.
+- JOSE and OBE operate as specialized functions within OBEJOSEMATRIX under MK governance. Their existing constitutions, records and procedures are preserved unless amended through proper approval.
+
+## 4. Historical and legacy records
+Earlier records may contain former numbering, names, independent-governance assumptions or older project mappings. They remain historical evidence. Reconcile each against the latest approved user decision and originating charter. Do not treat the old software register as controlling where it conflicts with the ratified MK Constitution and latest approved directory. Do not automatically transfer terminated or historical codes into active status.
+
+## 5. Status vocabulary
+- **Proposed:** concept or proposal only.
+- **Draft:** instrument prepared but not approved.
+- **Approved / Ratified:** formal decision evidenced.
+- **Implementation authorized:** permission to begin work.
+- **Implemented:** required components delivered and evidenced.
+- **Tested:** defined tests executed with recorded results.
+- **Deployed:** released to an operating environment.
+- **Independently verified:** reviewed by an appropriately independent reviewer.
+- **Suspended / Terminated:** status changed by documented competent decision.
+
+These states are not interchangeable.
+
+## 6. MK implementation workstreams
+1. Constitutional control: ratified constitution recorded; amendment control remains in force.
+2. System integration: reconcile each constituent system's charter, mandate, divisions, versions and reporting lines.
+3. Central governance: governance structure, Council Charter, Secretariat Procedures, appointment/delegation templates and independent audit charter drafted and committed; adoption and establishment pending.
+4. Universal Research Framework: develop research lifecycle, methodological standards and discipline-specific protocols.
+5. Ethics and quality: define risk tiers, review pathways, independent scrutiny and appeals.
+6. Intelligence and evidence: establish source provenance, evidence and claim registers, verification and confidence methods.
+7. Knowledge production: define outputs, review, publication and approval procedures.
+8. Archival control: register controlled documents and preserve originating-system ownership and version lineage.
+9. Digital infrastructure: audit GitHub, Supabase, Vercel, Notion, research-provider integrations, security, backups and deployment.
+10. Audit and performance: define indicators, evidence gates, corrective actions and periodic reporting.
+
+## 7. Implementation sequence and status
+- Stage 1 — Constitutional record and master register: initiated; constitutional instrument ratified and baseline register preserved.
+- Stage 2 — Central governance machinery design: draft instruments committed; formal adoption, establishment, appointments, secure register setup and operational testing pending.
+- Stage 3 — Legacy repository reconciliation: pending.
+- Stage 4 — Constituent-by-constituent integration audit: pending.
+- Stage 5 — Universal Research Framework V1.0: pending.
+- Stage 6 — Ethics, quality and independent review procedures: audit charter drafted; wider procedures pending.
+- Stage 7 — Digital and archival implementation verification: pending.
+- Stage 8 — Operational acceptance and first MK annual/periodic review: pending.
+
+## 8. Stage 2 controlled instruments
+The following files were committed to the project repository on 12 December 2026:
+1. `docs/MK/CENTRAL_GOVERNANCE_AND_ORGANIZATIONAL_STRUCTURE_V1.0_DRAFT.md`
+2. `docs/MK/CENTRAL_GOVERNANCE_COUNCIL_CHARTER_V1.0_DRAFT.md`
+3. `docs/MK/CENTRAL_EXECUTIVE_SECRETARIAT_PROCEDURES_V1.0_DRAFT.md`
+4. `docs/MK/APPOINTMENT_AND_DELEGATION_REGISTERS_V1.0_TEMPLATES.md`
+5. `docs/MK/INDEPENDENT_COMPLIANCE_AND_AUDIT_CHARTER_V1.0_DRAFT.md`
+
+These records are drafts or templates, not adopted instruments. No Council, Secretariat or audit office is thereby established. No person is appointed, no delegation is granted, and no central register is certified operational.
+
+## 9. Repository reconciliation warning
+The pre-existing BOT PROGRAM documentation contains older statements describing systems as independent, describing a different code mapping, and asserting older infrastructure states. These documents are retained as historical software records pending a controlled update. They must not be used as the current MK governance authority. Reconcile them in a separate reviewed change set; do not rewrite technical facts without re-verification.
+
+## 10. Audit trail
+- 2026-12-12: MK Constitution V1.0 ratified by explicit user decision, Articles 1–21 and Schedules I–VIII.
+- 2026-12-12: MK constitutional implementation authorized.
+- 2026-12-12: Initial master governance and integration register V1.0 established as a controlled baseline.
+- 2026-12-12: MK Central Governance and Organizational Structure V1.0 draft committed.
+- 2026-12-12: Council Charter, Secretariat Procedures, Appointment and Delegation Register templates, and Independent Compliance and Audit Charter committed as draft/template instruments.
+- 2026-12-12: Master Governance and Integration Register V1.1 issued to record Stage 2 evidence and preserve V1.0 history.
+
+## 11. Next required decisions and controls
+1. Competent MK authority formally adopts or returns the governance structure and supporting instruments for revision.
+2. Following adoption, issue a separate establishment decision defining Council composition, membership, quorum, voting and delegated powers.
+3. Appoint office-holders through signed/formally authenticated appointment instruments.
+4. Approve the secure location and custodian for controlled registers.
+5. Approve and test Secretariat procedures and audit independence safeguards.
+6. Conduct an evidence-based operational readiness audit before declaring any office operational.
