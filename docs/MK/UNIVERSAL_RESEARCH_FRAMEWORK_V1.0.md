@@ -2,7 +2,7 @@
 **Framework ID:** MK-URF-001  
 **Version:** 1.0  
 **Authority:** MK Constitution V1.0, ratified 12 December 2026  
-**Status:** Initial framework — approved for controlled implementation under MK; operational effectiveness not yet independently verified  
+**Status:** Draft V1.0 established for review and formal adoption; implementation not yet independently verified  
 **Scope:** All MATRIX systems, codes, directorates, projects and future constituent research units
 
 ## 1. Purpose and authority
@@ -208,7 +208,7 @@ This is Framework V1.0. Review should occur after initial pilots and at least pe
 ## 18. Adoption and implementation status
 **Framework:** MK-URF-001, Version 1.0.  
 **Authority:** MK Constitution V1.0.  
-**Status:** Initial framework established for controlled implementation.  
+**Status:** Draft V1.0 established; formal adoption and constituent-wide implementation remain pending.  
 **Not yet demonstrated:** constituent-wide adoption, operational templates, training, pilot completion, compliance, independent validation or full digital deployment.
 
 **End of Framework V1.0**
