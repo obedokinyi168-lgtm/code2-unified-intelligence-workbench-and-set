@@ -115,9 +115,9 @@ Integration means explicitly authorised interoperability. It does not merge syst
 
 ## MK integration — Stage 1 inventory reconciliation
 
-The first-pass inventory reconciliation is recorded in [docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md](docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md). It uses MK Master Governance and Integration Register V1.4 as the current nine-constituent baseline, records the separately ratified REFERENCING SYSTEM as pending controlled MK onboarding, and identifies legacy-code crosswalk and primary-evidence actions.
+The first-pass inventory reconciliation is recorded in [docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md](docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md). It uses MK Master Governance and Integration Register V1.5 as the current ten-constituent baseline. MK decision MK-ONB-RS-001 onboarded the separately ratified REFERENCING SYSTEM as MK-C10 on 13 December 2026; its independent identity is preserved and implementation remains unverified. Legacy-code crosswalk and primary-evidence actions remain open.
 
-The integration programme has been corrected to remove duplicate peer entries for former CODE identifiers and to classify JOSE and OBE as specialist functions within OBEJOSEMATRIX. Stage 1 first-pass review is complete; formal closure and the MK Master Register amendment remain pending competent review and evidence.
+The integration programme has been corrected to remove duplicate peer entries for former CODE identifiers and to classify JOSE and OBE as specialist functions within OBEJOSEMATRIX. Stage 1 first-pass review is complete; the onboarding register amendment is recorded in V1.5; other corrective actions, primary-source recovery and formal Stage 1 closure remain pending.
 
 
 ## MK Stage 4 constituent audit reports
@@ -135,3 +135,8 @@ First-pass repository-evidence audits are recorded for all nine constituents in 
 - [OBEJOSEMATRIX — Independent Research Investigation, Intelligence and Archival System](docs/MK/OBEJOSEMATRIX_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md)
 
 These are first-pass repository reviews, not independent audits or operational acceptance certificates. Corrective actions, primary-source recovery, implementation testing and independent assurance remain open. See the [Full System Integration Programme](docs/FULL_SYSTEM_INTEGRATION_PROGRAM.md) for the consolidated Stage 4 disposition. The separately ratified REFERENCING SYSTEM remains a distinct system pending competent MK onboarding and register amendment; it is not counted as a MATRIX constituent in V1.4.
+
+
+## REFERENCING SYSTEM — MK constituent MK-C10
+
+The REFERENCING SYSTEM was onboarded into MK by decision [MK-ONB-RS-001](docs/MK/MK_ONBOARDING_DECISION_MK-ONB-RS-001.md) on 13 December 2026. Its admission is recorded in [MK Master Governance and Integration Register V1.5](docs/MK/MASTER_GOVERNANCE_AND_INTEGRATION_REGISTER_V1.5.md). It remains an independent constituent with its own constitution, mandate, governance, divisions, registers, archive and version history. Onboarding does not certify implementation or operational readiness.
