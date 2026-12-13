@@ -111,3 +111,10 @@ See `docs/IMPLEMENTATION_STATUS.md` for the latest verified implementation state
 The federated Full System Integration Programme is documented in [docs/FULL_SYSTEM_INTEGRATION_PROGRAM.md](docs/FULL_SYSTEM_INTEGRATION_PROGRAM.md). It defines the integration scope, independence safeguards, target architecture, technical workstreams, 15 implementation stages, acceptance evidence, risks and change control.
 
 Integration means explicitly authorised interoperability. It does not merge systems, transfer ownership, grant automatic access, alter constitutional authority or certify operational completion. Each stage requires documented evidence and review before its status can be advanced.
+
+
+## MK integration — Stage 1 inventory reconciliation
+
+The first-pass inventory reconciliation is recorded in [docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md](docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md). It uses MK Master Governance and Integration Register V1.4 as the current nine-constituent baseline, records the separately ratified REFERENCING SYSTEM as pending controlled MK onboarding, and identifies legacy-code crosswalk and primary-evidence actions.
+
+The integration programme has been corrected to remove duplicate peer entries for former CODE identifiers and to classify JOSE and OBE as specialist functions within OBEJOSEMATRIX. Stage 1 first-pass review is complete; formal closure and the MK Master Register amendment remain pending competent review and evidence.
