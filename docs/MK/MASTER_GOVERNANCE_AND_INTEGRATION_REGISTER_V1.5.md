@@ -153,3 +153,14 @@ AMBER denotes incomplete repository evidence, not institutional failure or non-e
 
 ### 10.4 Next sequence
 Recover MATRIX 1 primary instruments and historical versions first. Then validate its divisions, governance, registers and operational procedures. Only after these are verified should implementation testing and any proposed activation or release be assessed. Continue with MATRIX 2 constituent verification after the MATRIX 1 evidence-recovery gate is resolved or formally recorded as blocked.
+
+
+## 12. Universal Research Findings and GitHub Preservation Framework
+
+MK-UGF-001, Version 1.0, was approved by explicit user authorization on 14 December 2026 and committed at `docs/MK/MK_UGF_001_UNIVERSAL_RESEARCH_FINDINGS_AND_GITHUB_PRESERVATION_FRAMEWORK_V1.0.md`.
+
+The framework makes GitHub preservation mandatory for every project in which MK is the primary research commander. It applies across all constituent MATRIX systems and delegated specialist systems operating under MK command. Preliminary, interim, negative, disputed, corrected and final findings must be recorded with provenance, methods, limitations and an explicit verification status.
+
+MATRIX 4 coordinates workflow and quality checks; the responsible specialist system validates disciplinary content; the Referencing System verifies references within its mandate; JOSE functions investigate and assess evidence; OBE functions register and preserve controlled records. Repository commits must be verified and recorded by path and commit identifier. Sensitive or restricted material must be preserved through appropriately controlled storage and must not be exposed in a public repository. Approval of the framework does not itself prove project-by-project implementation or compliance.
+
+**Status:** Framework approved and committed; rollout across active projects, project indexing and compliance audits remain pending.
