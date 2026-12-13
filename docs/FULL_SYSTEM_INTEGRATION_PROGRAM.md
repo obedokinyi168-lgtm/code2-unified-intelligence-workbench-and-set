@@ -2,7 +2,7 @@
 
 **Programme status:** Authorised for planning and controlled implementation only where the relevant authority and evidence exist. This document does not certify that integration is implemented or operational.
 
-**Governance model:** MK provides supreme governance and institutional coordination. Every MATRIX system and code retains its own constitutional identity, mandate, governance, records, access controls, archive, version history, and approval authority. Integration is federated interoperability, not merger or absorption.
+**Governance model:** MK provides supreme governance and institutional coordination under MK Constitution V1.0. Each constituent retains its specialised identity, mandate, internal structure, records, access controls, archive, version history and delegated operational autonomy under MK. The integration model is federated interoperability, not merger or absorption.
 
 ## 1. Purpose
 
@@ -10,27 +10,41 @@ Establish secure, auditable and explicitly authorised information exchange acros
 
 ## 2. Scope register
 
-The integration inventory includes:
+### 2.1 Current MK constituent directory
 
-- MK — supreme governance and institutional coordination.
-- MATRIX 1 — Academic Research System and its registered research coordination mandate.
-- MATRIX 2 — Content Research, Development and Knowledge Production System.
-- MATRIX 3 — Geographical Research System.
-- MATRIX 8 — independent system under its ratified constitution.
-- CODE 001 — Academic Research System.
-- CODE 002 — Technical Research System.
-- CODE 4 — Global University Academic Investigation Program.
-- CODE 5 — Theory Development, Knowledge Innovation and Discipline Formation System.
-- CODE 6 — Business, Economics, Finance and Digital Economy Research System.
-- JOSE — Independent Analysis and Investigation System.
-- OBE — Archival and Preservation System.
-- REFERENCING SYSTEM — independent reference scanning, authentication, verification and management system.
+The controlling baseline is MK Master Governance and Integration Register V1.4 (MK-MGIR-001, control date 12 December 2026), which lists nine constituents:
 
-This is an initial inventory based on recorded institutional context. Before implementation, reconcile every entry against the authoritative Master Register, constitutions, current versions, ratification records and subsequent decisions. Do not infer missing mandates or silently resolve conflicting names/statuses.
+1. MATRIX 1 — Business, Economics, Finance and Digital Economy Research System (former CODE 6).
+2. MATRIX 2 — Content Research, Development and Knowledge Production System.
+3. MATRIX 3 — Geographical Research System (former CODE 8).
+4. MATRIX 4 — Research Operations Framework (former CODE 7).
+5. MATRIX 5 — Technical Research System (former CODE 002).
+6. MATRIX 6 — Academic Research System (former CODE 001).
+7. MATRIX 7 — Theory Development, Knowledge Innovation and Discipline Formation System (former CODE 5).
+8. MATRIX 8 — Universal Knowledge System.
+9. OBEJOSEMATRIX — Independent Research Investigation, Intelligence and Archival System. JOSE (investigation and evidence intelligence) and OBE (document registration, preservation and archival custody) are specialist functions within this constituent system, not additional peer constituents in the V1.4 directory.
+
+MK is the supreme governance authority under MK Constitution V1.0. Each constituent retains its specialised identity, mandate, internal structure, records, version history and delegated operational autonomy under MK.
+
+### 2.2 Newly ratified system pending controlled MK onboarding
+
+The REFERENCING SYSTEM Constitution V1.0 was ratified on 13 December 2026 under RS-RAT-001. Its Division 02 — Reference Authentication and Verification Charter V1.0 (RS-DIV-02-001) was also ratified/authorised on 13 December 2026. The REFERENCING SYSTEM is a distinct system with its own mandate and governance. It is included in the integration work programme as a newly ratified system pending controlled onboarding and amendment of the MK Master Register. Its inclusion here does not itself constitute that MK register amendment or imply operational establishment.
+
+### 2.3 Legacy identifiers and unresolved crosswalk
+
+The following former identifiers are crosswalk entries, not separate peer constituents in addition to the MATRIX systems: CODE 6 → MATRIX 1; CODE 8 → MATRIX 3; CODE 7 → MATRIX 4; CODE 002 → MATRIX 5; CODE 001 → MATRIX 6; CODE 5 → MATRIX 7.
+
+CODE 4 — Global University Academic Investigation Program — is not mapped as a current constituent in V1.4. Its originating instrument, historical status and relationship to the current directory remain unresolved and must be determined through a source-backed crosswalk. Do not assign CODE 4 to a MATRIX system by inference. Preserve the recorded termination history of CODE 3 and the separate namespaces of Frameworks A/B/C. Do not silently reactivate or renumber historical records.
+
+The BOT PROGRAM repository and application are technical infrastructure, not an additional institutional constituent or source of governance authority.
+
+### 2.4 Inventory reconciliation record
+
+The first-pass Stage 1 inventory review is documented in `docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md`. It identifies nine current V1.4 constituents, the separately ratified REFERENCING SYSTEM awaiting MK onboarding, the former-code crosswalk, and unresolved evidence and classification actions. Stage 1 formal closure remains pending corrective actions and competent MK review.
 
 ## 3. Non-negotiable independence safeguards
 
-1. No system is subordinated to another system through technical integration.
+1. Technical integration does not merge constituents, transfer ownership, or create an additional hierarchy between constituent systems; MK's constitutional governing authority remains in force.
 2. MK governance is exercised through its valid constitutional authority and documented decisions.
 3. Each system owns and controls its own records, work products, operational decisions and approvals.
 4. Cross-system access and information exchange require explicit authorisation, a defined purpose, minimum necessary data, and an audit record.
@@ -89,7 +103,7 @@ A stage may be marked complete only when its acceptance evidence is recorded and
 
 ## 7. Initial dependency order
 
-Start with authoritative register reconciliation and governance boundaries. Then approve the architecture and data classification. Implement identity and system isolation before enabling cross-system interfaces. Integrate reference verification and JOSE–OBE workflows after access and custody controls exist. Run security and interoperability tests before any operational pilot. Activate AI agents only after all relevant governance and safety gates pass.
+Start with authoritative register reconciliation and governance boundaries. The Stage 1 first-pass review is recorded, but formal closure remains pending the corrective actions in the Stage 1 report, including a competent MK decision on REFERENCING SYSTEM onboarding and a source-backed CODE 4 crosswalk. Then approve the architecture and data classification. Implement identity and system isolation before enabling cross-system interfaces. Integrate reference verification and JOSE–OBE workflows after access and custody controls exist. Run security and interoperability tests before any operational pilot. Activate AI agents only after all relevant governance and safety gates pass.
 
 ## 8. Risks and controls
 
