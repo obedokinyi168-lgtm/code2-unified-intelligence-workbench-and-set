@@ -137,3 +137,17 @@ The review confirms MATRIX 2's current directory identity and the recorded direc
 
 Corrective actions MK-M2-01 through MK-M2-10 are recorded in the audit report. The next gate is recovery and verification of the authoritative MATRIX 2 V2 source pack, followed by register/output inspection and workflow testing. Proceed to MATRIX 3 after the MATRIX 2 evidence gate is resolved or formally recorded as blocked.
 
+## Stage 4 — MATRIX 3 constituent audit record (13 December 2026)
+
+The first-pass repository-evidence review for MATRIX 3 has been completed under audit ID **MK-ST4-M3-AUD-001**, Version 1.0.
+
+Controlled report:
+- `docs/MK/MATRIX_3_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`
+- Status: first-pass repository review completed; constitutional source recovery, formal verification of the 20-division architecture, operating-instrument recovery and implementation testing remain open.
+
+The review confirms MATRIX 3's identity and former CODE 8 crosswalk. The 20-division architecture remains approved in principle; the reviewed repository did not establish formal constitutional ratification, a controlled current version, approved division mandates, geographical/source registers, archival operations or operational test results.
+
+**Preliminary result:** AMBER — evidence incomplete, not a finding of institutional failure. MATRIX 3 is not certified fully implemented, deployed, tested or operationally accepted.
+
+Corrective actions MK-M3-01 through MK-M3-10 are recorded in the audit report. MATRIX 2's separate audit MK-ST4-M2-AUD-001 remains open; this MATRIX 3 review does not close or waive MATRIX 2 actions. The next constituent review is MATRIX 4.
+
