@@ -151,3 +151,18 @@ The review confirms MATRIX 3's identity and former CODE 8 crosswalk. The 20-divi
 
 Corrective actions MK-M3-01 through MK-M3-10 are recorded in the audit report. MATRIX 2's separate audit MK-ST4-M2-AUD-001 remains open; this MATRIX 3 review does not close or waive MATRIX 2 actions. The next constituent review is MATRIX 4.
 
+
+
+## Stage 4 — MATRIX 4 constituent audit record (13 December 2026)
+
+The first-pass repository-evidence review for MATRIX 4 has been completed under audit ID **MK-ST4-M4-AUD-001**, Version 1.0.
+
+Controlled report:
+- `docs/MK/MATRIX_4_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`
+- Status: first-pass repository review completed; originating CODE 7 instrument recovery, formal lineage/renumbering evidence, current MATRIX 4 charter, governance and operational verification remain open.
+
+The review confirms MATRIX 4's directory identity as the Research Operations Framework (former CODE 7) and its high-level remit of research operations, planning, coordination and process control. The preliminary legacy Master Code Register references a CODE 7 Establishment Charter/Proposed Constitution V1.0, Mobilisation and Action Register V1.0, and Research Operations and Evidence Management Framework Working Draft 1.0. However, the primary instruments and a competent adoption/lineage decision were not located in the reviewed repository. Stage 3 had already warned against automatically transferring legacy CODE 7 approval or mobilisation status to MATRIX 4.
+
+**Preliminary result:** AMBER — evidence incomplete, not a finding of institutional failure. MATRIX 4 is not certified fully implemented, tested, deployed or operationally accepted.
+
+Corrective actions MK-M4-01 through MK-M4-10 are recorded in the audit report. MATRIX 2 and MATRIX 3 corrective actions remain open independently; this review does not close or waive them. The next constituent review is MATRIX 5.
