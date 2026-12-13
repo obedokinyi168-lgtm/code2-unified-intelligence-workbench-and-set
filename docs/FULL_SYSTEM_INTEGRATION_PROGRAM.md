@@ -122,3 +122,18 @@ This document records the target programme and its acceptance criteria. It does 
 ## 10. Change control
 
 All changes to this programme must be committed with a descriptive message, reviewed against the authoritative governance instruments, and linked to evidence. Material changes to institutional mandates, constitutions, appointments or approval authority require the appropriate institutional decision outside the software commit process.
+
+## Stage 4 — MATRIX 2 constituent audit record (13 December 2026)
+
+The first-pass repository-evidence review for MATRIX 2 has been completed under audit ID **MK-ST4-M2-AUD-001**, Version 1.0.
+
+Controlled report:
+- `docs/MK/MATRIX_2_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`
+- Status: first-pass repository review completed; primary V2 instrument recovery, 15-division verification, implementation testing and independent assurance remain open.
+
+The review confirms MATRIX 2's current directory identity and the recorded direction to implement V2. It did not locate a complete authoritative V2 instrument, formal constituent approval pack, controlled 15-division register, populated MATRIX 2 registers, representative V2 output evidence or operational test results in the reviewed repository. General MK framework references do not substitute for MATRIX 2's own approved procedures.
+
+**Preliminary result:** AMBER — evidence incomplete, not a finding of institutional failure. MATRIX 2 is not certified fully implemented, deployed, tested or operationally accepted.
+
+Corrective actions MK-M2-01 through MK-M2-10 are recorded in the audit report. The next gate is recovery and verification of the authoritative MATRIX 2 V2 source pack, followed by register/output inspection and workflow testing. Proceed to MATRIX 3 after the MATRIX 2 evidence gate is resolved or formally recorded as blocked.
+
