@@ -12,7 +12,7 @@ Establish secure, auditable and explicitly authorised information exchange acros
 
 ### 2.1 Current MK constituent directory
 
-The controlling baseline is MK Master Governance and Integration Register V1.4 (MK-MGIR-001, control date 12 December 2026), which lists nine constituents:
+The controlling baseline is MK Master Governance and Integration Register V1.5 (MK-MGIR-001, control date 13 December 2026), which lists ten constituents. V1.4 is retained as the historical pre-onboarding baseline:
 
 1. MATRIX 1 — Business, Economics, Finance and Digital Economy Research System (former CODE 6).
 2. MATRIX 2 — Content Research, Development and Knowledge Production System.
@@ -22,13 +22,14 @@ The controlling baseline is MK Master Governance and Integration Register V1.4 (
 6. MATRIX 6 — Academic Research System (former CODE 001).
 7. MATRIX 7 — Theory Development, Knowledge Innovation and Discipline Formation System (former CODE 5).
 8. MATRIX 8 — Universal Knowledge System.
-9. OBEJOSEMATRIX — Independent Research Investigation, Intelligence and Archival System. JOSE (investigation and evidence intelligence) and OBE (document registration, preservation and archival custody) are specialist functions within this constituent system, not additional peer constituents in the V1.4 directory.
+9. OBEJOSEMATRIX — Independent Research Investigation, Intelligence and Archival System. JOSE (investigation and evidence intelligence) and OBE (document registration, preservation and archival custody) are specialist functions within this constituent system, not additional peer constituents.
+10. REFERENCING SYSTEM — Independent reference discovery, authentication, verification and reference intelligence system (MK-C10), onboarded by MK decision MK-ONB-RS-001 dated 13 December 2026.
 
 MK is the supreme governance authority under MK Constitution V1.0. Each constituent retains its specialised identity, mandate, internal structure, records, version history and delegated operational autonomy under MK.
 
-### 2.2 Newly ratified system pending controlled MK onboarding
+### 2.2 REFERENCING SYSTEM — onboarded constituent and implementation boundary
 
-The REFERENCING SYSTEM Constitution V1.0 was ratified on 13 December 2026 under RS-RAT-001. Its Division 02 — Reference Authentication and Verification Charter V1.0 (RS-DIV-02-001) was also ratified/authorised on 13 December 2026. The REFERENCING SYSTEM is a distinct system with its own mandate and governance. It is included in the integration work programme as a newly ratified system pending controlled onboarding and amendment of the MK Master Register. Its inclusion here does not itself constitute that MK register amendment or imply operational establishment.
+The REFERENCING SYSTEM Constitution V1.0 was ratified on 13 December 2026 under RS-RAT-001. Its Division 02 — Reference Authentication and Verification Charter V1.0 (RS-DIV-02-001) was also ratified/authorised on 13 December 2026. The REFERENCING SYSTEM is a distinct system with its own mandate and governance. It was formally onboarded as MK-C10 by MK decision MK-ONB-RS-001 on 13 December 2026 and entered in MK-MGIR-001 V1.5. Its independent identity and governance remain intact. Onboarding does not imply operational establishment, appointments, completed registers, infrastructure, testing or operational acceptance.
 
 ### 2.3 Legacy identifiers and unresolved crosswalk
 
@@ -40,7 +41,7 @@ The BOT PROGRAM repository and application are technical infrastructure, not an 
 
 ### 2.4 Inventory reconciliation record
 
-The first-pass Stage 1 inventory review is documented in `docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md`. It identifies nine current V1.4 constituents, the separately ratified REFERENCING SYSTEM awaiting MK onboarding, the former-code crosswalk, and unresolved evidence and classification actions. Stage 1 formal closure remains pending corrective actions and competent MK review.
+The Stage 1 inventory review is documented in `docs/MK/STAGE_1_INSTITUTIONAL_INVENTORY_RECONCILIATION_V1.0.md`. MK-ONB-RS-001 admits the REFERENCING SYSTEM as MK-C10 and MK-MGIR-001 V1.5 records the ten-constituent directory. Other corrective actions, primary-source recovery and formal Stage 1 closure remain open.
 
 ## 3. Non-negotiable independence safeguards
 
@@ -103,7 +104,7 @@ A stage may be marked complete only when its acceptance evidence is recorded and
 
 ## 7. Initial dependency order
 
-Start with authoritative register reconciliation and governance boundaries. The Stage 1 first-pass review is recorded, but formal closure remains pending the corrective actions in the Stage 1 report, including a competent MK decision on REFERENCING SYSTEM onboarding and a source-backed CODE 4 crosswalk. Then approve the architecture and data classification. Implement identity and system isolation before enabling cross-system interfaces. Integrate reference verification and JOSE–OBE workflows after access and custody controls exist. Run security and interoperability tests before any operational pilot. Activate AI agents only after all relevant governance and safety gates pass.
+Start with authoritative register reconciliation and governance boundaries. The Stage 1 first-pass review is recorded, but formal closure remains pending the corrective actions in the Stage 1 report, including implementation of the REFERENCING SYSTEM onboarding decision, primary-source recovery and a source-backed CODE 4 crosswalk. Then approve the architecture and data classification. Implement identity and system isolation before enabling cross-system interfaces. Integrate reference verification and JOSE–OBE workflows after access and custody controls exist. Run security and interoperability tests before any operational pilot. Activate AI agents only after all relevant governance and safety gates pass.
 
 ## 8. Risks and controls
 
@@ -188,4 +189,9 @@ Evidence qualifications:
 
 **Stage 4 first-pass coverage:** MATRIX 1–8 and OBEJOSEMATRIX each have a first-pass audit report on record. This completes initial constituent-by-constituent repository review coverage, not corrective-action closure. All corrective actions remain open independently. The MATRIX 1 audit was prepared against V1.3 and requires refresh against V1.4 during controlled audit-register consolidation.
 
-**Stage 4 disposition:** FIRST-PASS AUDIT COVERAGE COMPLETE — AMBER / NOT CERTIFIED. Primary-source recovery, corrective-action closure, current version/structure verification, implementation testing and independent assurance remain outstanding. The separately ratified REFERENCING SYSTEM remains outside the nine-constituent V1.4 directory pending competent MK onboarding decision and register amendment.
+**Stage 4 disposition:** FIRST-PASS AUDIT COVERAGE COMPLETE — AMBER / NOT CERTIFIED. Primary-source recovery, corrective-action closure, current version/structure verification, implementation testing and independent assurance remain outstanding. The REFERENCING SYSTEM is now onboarded as MK-C10 in MK-MGIR-001 V1.5 under MK-ONB-RS-001. It is included in the MK directory but is not certified operational; its implementation and evidence actions remain open.
+
+
+## MK onboarding decision — REFERENCING SYSTEM (13 December 2026)
+
+MK decision **MK-ONB-RS-001** admits the REFERENCING SYSTEM as the tenth constituent, **MK-C10**. The decision record is `docs/MK/MK_ONBOARDING_DECISION_MK-ONB-RS-001.md`; the controlling register is MK-MGIR-001 V1.5. Preserve the system's separate constitution, mandate, governance, divisions, registers, archive, version history and delegated autonomy. No merger or automatic data access is authorised. Onboarding is approved; implementation and operational acceptance remain unverified.
