@@ -166,3 +166,26 @@ The review confirms MATRIX 4's directory identity as the Research Operations Fra
 **Preliminary result:** AMBER — evidence incomplete, not a finding of institutional failure. MATRIX 4 is not certified fully implemented, tested, deployed or operationally accepted.
 
 Corrective actions MK-M4-01 through MK-M4-10 are recorded in the audit report. MATRIX 2 and MATRIX 3 corrective actions remain open independently; this review does not close or waive them. The next constituent review is MATRIX 5.
+
+
+## Stage 4 — remaining constituent first-pass audits (13 December 2026)
+
+First-pass repository-evidence reports have been added for:
+- MATRIX 5 — Technical Research System (former CODE 002): `docs/MK/MATRIX_5_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`, MK-ST4-M5-AUD-001.
+- MATRIX 6 — Academic Research System (former CODE 001): `docs/MK/MATRIX_6_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`, MK-ST4-M6-AUD-001.
+- MATRIX 7 — Theory Development, Knowledge Innovation and Discipline Formation System (former CODE 5): `docs/MK/MATRIX_7_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`, MK-ST4-M7-AUD-001.
+- MATRIX 8 — Universal Knowledge System: `docs/MK/MATRIX_8_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`, MK-ST4-M8-AUD-001.
+- OBEJOSEMATRIX — Independent Research Investigation, Intelligence and Archival System: `docs/MK/OBEJOSEMATRIX_CONSTITUENT_SYSTEM_EVIDENCE_AND_COMPLIANCE_AUDIT_V1.0.md`, MK-ST4-OBEJOSE-AUD-001.
+
+Each report records identity, mandate context, repository evidence and limitations, governance compatibility requirements, corrective actions and preliminary status. All are first-pass repository reviews only, not independent audits or operational acceptance certificates.
+
+Evidence qualifications:
+- MATRIX 5: CODE 002 V7/V8 source instruments and disputed Section 78 require recovery; Framework B remains a separate namespace pending authoritative lineage evidence.
+- MATRIX 6: CODE 001 Version 6 / Release 0.5 is recorded as M1/non-final; Framework A attribution remains separate and unverified.
+- MATRIX 7: approval and a 15-division design are recorded in project history, but primary charter, approval record and controlled division schedule were not located.
+- MATRIX 8: ratification is recorded in project context and MK V1.4; exact Constitution V1.0, five schedules and M8-RAT-001 require repository preservation and verification.
+- OBEJOSEMATRIX: JOSE and OBE remain specialist functions within one constituent. Their constitutions, joint governance instrument, current registers, actual archival custody and operational tests require primary evidence.
+
+**Stage 4 first-pass coverage:** MATRIX 1–8 and OBEJOSEMATRIX each have a first-pass audit report on record. This completes initial constituent-by-constituent repository review coverage, not corrective-action closure. All corrective actions remain open independently. The MATRIX 1 audit was prepared against V1.3 and requires refresh against V1.4 during controlled audit-register consolidation.
+
+**Stage 4 disposition:** FIRST-PASS AUDIT COVERAGE COMPLETE — AMBER / NOT CERTIFIED. Primary-source recovery, corrective-action closure, current version/structure verification, implementation testing and independent assurance remain outstanding. The separately ratified REFERENCING SYSTEM remains outside the nine-constituent V1.4 directory pending competent MK onboarding decision and register amendment.
