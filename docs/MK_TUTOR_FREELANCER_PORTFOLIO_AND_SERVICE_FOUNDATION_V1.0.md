@@ -380,3 +380,9 @@ The user has not authorised public profile publication, client outreach, payment
 The user has identified **St Peter’s Nyakemincha Senior School** as the setting for their formal teaching experience and has supplied the learner levels **Forms 1, 2 and 3** (entered as 2, 1, 3).
 
 For public-facing use, retain the institution name and form levels as user-supplied information, but do not add employment dates, job title, exact subjects taught at that school, duties, outcomes or references until the user confirms them. Confirm the institution's preferred official spelling before publishing externally.
+
+## 23. User-confirmed subjects taught at St Peter’s Nyakemincha Senior School
+
+The user confirms that their formal teaching experience at **St Peter’s Nyakemincha Senior School** covered **both Geography and Religious Studies**, with learner levels **Forms 1, 2 and 3**.
+
+This record reflects the user's own confirmation. Do not infer dates, job title, employment status, detailed duties, examination results, qualification, or references. Before placing the school name in a public-facing profile, obtain the user's permission and confirm the institution's preferred official spelling.
