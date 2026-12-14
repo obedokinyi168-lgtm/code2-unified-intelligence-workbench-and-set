@@ -1,9 +1,9 @@
 # Tutor and Freelancer Development Programme — Portfolio and Service Foundation
 
 **Document ID:** MK-TF-001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Date:** 14 December 2026  
-**Status:** Working draft for user review; not a published professional profile  
+**Status:** Working programme draft incorporating confirmed delivery and subject preferences; not a published professional profile  
 **Governance:** MK coordination; constituent systems retain their mandates  
 **Purpose:** Establish an honest, evidence-led starting point for the user's tutoring and freelance practice.
 
@@ -237,3 +237,140 @@ No personal contact details should be added to public repository files.
 ## 13. Approval and implementation boundary
 
 This is a working programme document. It does not publish a profile, contact clients, collect payments, appoint institutional officers, activate agents, change production infrastructure or deploy software. Those actions require separate explicit authorisation where applicable.
+
+
+## 14. Confirmed programme choices — 14 December 2026
+
+The user has confirmed:
+- Teaching experience: **formal teaching experience**.
+- Initial tutoring subjects: **Geography and Religious Studies**.
+- Preferred delivery: **online**.
+
+These are user-confirmed programme facts. They do not, by themselves, establish a teaching qualification, licence, employer, institution, duration of service, grade level, employment status or specific teaching responsibilities. Those details remain unverified and must not be invented in marketing materials.
+
+## 15. Refined professional service model
+
+### Primary offer 1 — Online Geography tutoring
+
+**Purpose:** Help learners understand geographical concepts, interpret evidence and apply geographical knowledge to real situations.
+
+Initial teachable areas to develop into lesson packages:
+- Foundations of Geography and geographical concepts.
+- Physical Geography and human-environment relationships.
+- Human Geography, population, settlement and economic activity.
+- Fieldwork and introductory geographical research methods.
+- Map, photograph and image interpretation, limited to methods the tutor can demonstrate competently.
+- Study, revision and examination preparation through teaching and guided practice.
+
+Each offer must specify learner level, syllabus/curriculum basis, session length, learning outcomes, materials, practice activity and feedback method. Do not advertise advanced GIS, surveying or specialist statistical services until competence and tools have been demonstrated.
+
+### Primary offer 2 — Online Religious Studies tutoring
+
+**Purpose:** Help learners understand religious concepts, traditions, texts, methods and scholarly debates through accurate, balanced and age-appropriate instruction.
+
+Initial teachable areas to develop:
+- Introduction to the academic study of religion.
+- Comparative study of religious traditions.
+- Philosophy of religion and critical thinking.
+- Phenomenology of religion, where learner level and source base are appropriate.
+- History and development of religious traditions.
+- Research and essay-planning skills for Religious Studies.
+
+Teaching should distinguish academic explanation from personal belief or devotional instruction, represent traditions fairly, and identify contested interpretations.
+
+### Supporting offer 3 — Educational resource development
+
+Prepare lesson plans, teaching notes, topic outlines, revision resources, presentations, guided exercises and formative assessments. Each commissioned resource must state the intended learner level and the curriculum or source basis. Institutional alignment or approval must never be implied without evidence.
+
+### Supporting offer 4 — Research and referencing instruction
+
+Offer source discovery instruction, source-evaluation guidance, reference verification, annotated bibliography support and research-methods tutoring. The service teaches and supports the client's own work; it does not produce work for dishonest submission or fabricate research.
+
+## 16. Online tutoring delivery standard
+
+A standard online tutoring cycle should include:
+
+1. **Before the first session:** learner enquiry, subject and level, learning goal, current challenges, curriculum or syllabus, accessibility needs and guardian involvement where appropriate.
+2. **Diagnostic:** a short discussion or low-stakes task to establish prior knowledge. Avoid collecting unnecessary sensitive information.
+3. **Learning plan:** agree a small number of measurable outcomes and a realistic sequence of sessions.
+4. **Session preparation:** prepare a structured lesson, examples, visual or written materials, guided practice and checks for understanding.
+5. **Live session:** explain, model, question, practise and provide feedback. Learner participation should be central.
+6. **After-session note:** send a concise summary, practice task and next steps, with learner/guardian consent and appropriate privacy safeguards.
+7. **Progress review:** periodically compare performance with the agreed outcomes and adapt the plan.
+
+Use a reliable video-meeting platform selected with the learner/client. Maintain a low-bandwidth fallback such as a compressed PDF or text lesson and an agreed asynchronous follow-up method. Confirm the platform, connectivity and safeguarding arrangements before accepting a learner. Do not record sessions by default; obtain informed permission from all relevant participants before any recording.
+
+## 17. Initial productised service packages — scope before pricing
+
+The following are service designs, not published prices or promises of results.
+
+- **Single-topic lesson:** one agreed topic, one live online session, a short learning resource and practice questions.
+- **Four-session learning block:** diagnostic, four sequenced sessions, practice tasks and a progress review.
+- **Revision support block:** topic prioritisation, guided revision sessions, practice questions and feedback.
+- **Research skills clinic:** one focused session on literature searching, evaluating sources or referencing, with a reusable checklist.
+- **Educational resource commission:** a defined lesson plan, teaching note or revision resource with stated learner level, source basis and one agreed revision cycle.
+
+Every quotation should specify preparation time, live contact time, deliverables, deadline, cancellation terms, revision limits, payment timing and what is excluded. Rates remain pending evidence on local demand, comparable services, costs, time and the user's income goals.
+
+## 18. Portfolio build sequence and acceptance criteria
+
+### Portfolio item A — Geography teaching sample
+Produce a complete 45–60 minute demonstration lesson, with timing adjusted to the target learner level. Include a lesson brief, measurable outcomes, explanation, a Kenyan or East African case, guided activity, formative assessment, answer guidance, claim-level references and tutor reflection.
+
+### Portfolio item B — Religious Studies teaching sample
+Produce a complete 45–60 minute demonstration lesson. Include key terms, balanced academic treatment, at least two relevant scholarly approaches, examples, discussion activity, assessment, verified references and tutor reflection.
+
+### Portfolio item C — Online tutoring demonstration
+Prepare a short sample session plan and learner handout showing how an online lesson is structured, how understanding is checked, and how feedback and follow-up are provided. Do not publish a real learner's identity or work.
+
+### Portfolio item D — Research and referencing demonstration
+Prepare a source-evaluation brief with a research question, search approach, bibliographic metadata, verification checks, claim-to-source mapping, limitations and a reproducible verification log.
+
+A portfolio item is ready for external viewing only after:
+- factual and subject accuracy review;
+- reference verification;
+- clarity and learner-level review;
+- originality and attribution check;
+- privacy and permissions check;
+- correction of identified errors;
+- clear labelling as a demonstration sample rather than commissioned client work.
+
+## 19. Evidence required to complete the public professional profile
+
+The user has confirmed formal teaching experience. Before describing that experience publicly, obtain and verify the details below:
+- role/title actually held;
+- institution or setting, if it may be named;
+- dates or duration;
+- learner levels and subjects taught;
+- actual teaching responsibilities;
+- qualification and certificate details, if any;
+- references or documentary evidence that may lawfully be disclosed.
+
+If an institution or referee must remain confidential, use a truthful general description and do not disclose private information. Never upload certificates, identity documents, learner records or referee contact details to a public repository.
+
+## 20. Updated responsibility sequence
+
+For the two teaching portfolio samples:
+1. **MATRIX 6** leads academic accuracy, pedagogy, learning outcomes and assessment design.
+2. **MATRIX 2** develops the lesson content and learner-facing materials.
+3. **REFERENCING SYSTEM** verifies sources and bibliographic details.
+4. **MATRIX 4** coordinates review, versioning and quality assurance.
+5. **MATRIX 3** contributes geographical cases and methods to the Geography sample.
+6. **MATRIX 7** contributes theory where it materially strengthens the explanation.
+7. **MATRIX 8** supports cross-domain synthesis and knowledge organisation.
+8. **OBEJOSEMATRIX** registers and preserves approved evidence and final records under its authorised procedures.
+9. **MATRIX 1** later evaluates market positioning, service costs and pricing using evidence.
+10. **MATRIX 5** supports the online delivery workflow and technical setup after the teaching model is defined.
+
+This sequence is a task allocation proposal, not a change to constituent mandates. Systems should be engaged in sequence with their scopes respected; no agent activation or production integration is implied.
+
+## 21. Immediate next actions
+
+1. Build the Geography demonstration lesson.
+2. Build the Religious Studies demonstration lesson.
+3. Create a reusable online learner diagnostic and four-session progress plan.
+4. Prepare a draft professional profile with explicit placeholders for unverified teaching history and qualifications.
+5. Review service scope and safeguarding/privacy arrangements before any pilot.
+6. Evaluate rates only after the service packages and preparation workload are known.
+
+The user has not authorised public profile publication, client outreach, payment collection, public disclosure of personal contact details, production changes or agent activation.
