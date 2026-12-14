@@ -374,3 +374,9 @@ This sequence is a task allocation proposal, not a change to constituent mandate
 6. Evaluate rates only after the service packages and preparation workload are known.
 
 The user has not authorised public profile publication, client outreach, payment collection, public disclosure of personal contact details, production changes or agent activation.
+
+## 22. User-confirmed teaching setting and learner levels
+
+The user has identified **St Peter’s Nyakemincha Senior School** as the setting for their formal teaching experience and has supplied the learner levels **Forms 1, 2 and 3** (entered as 2, 1, 3).
+
+For public-facing use, retain the institution name and form levels as user-supplied information, but do not add employment dates, job title, exact subjects taught at that school, duties, outcomes or references until the user confirms them. Confirm the institution's preferred official spelling before publishing externally.
