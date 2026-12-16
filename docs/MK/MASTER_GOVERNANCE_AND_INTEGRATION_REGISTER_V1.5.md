@@ -176,3 +176,14 @@ Controlled development records:
 - Implementation Roadmap V1.0: `docs/MK/MK_CIRP_IMPLEMENTATION_ROADMAP_V1.0.md`.
 
 **Status:** Development authorised; framework review and formal ratification pending. Eight divisions are proposed, not established. No officers are appointed, no software is built, and no new baseline audit is certified complete by this entry. The original MATRIX repositories, identities, mandates and version histories remain authoritative for their respective systems.
+
+
+## 13. MK-CIRP framework review and division design — 16 December 2026
+
+The following controlled development records have been added:
+- `docs/MK/MK_CIRP_FRAMEWORK_REVIEW_REPORT_V1.0.md` — documentary consistency review against MK Constitution V1.0, Register V1.5, MK-CIRP decision, framework draft and roadmap. Review report ID MK-CIRP-REV-001.
+- `docs/MK/MK_CIRP_DIVISION_MANDATES_V1.0_REVIEW_DRAFT.md` — eight proposed division mandates, interfaces, deliverables, limitations and decision-rights boundary.
+
+**Material issue:** MATRIX 9 is included in the authorised MK-CIRP audit universe under MK-CIRP-DEC-001, but its identity and originating instrument were not established in the retrieved Constitution Article 5 / Register V1.5 directory. It remains subject to identity-and-authority verification; no mandate or repository is inferred.
+
+**Status:** Documentary framework review completed for the listed instruments; framework Revision 1 and formal approval/ratification remain pending. Eight division mandate drafts prepared; divisions are not established and no officers are appointed. Audit manual, registers, technical build, pilot, baseline audits and activation remain pending. No software build or baseline audit completion is claimed.
