@@ -9,8 +9,8 @@
 |---|---|---|---|
 | 0 | Record identity, scope and authority | Decision record and controlled system entry | Decision recorded |
 | 1 | Develop framework V1.0 | Complete review draft | Draft prepared |
-| 2 | Review and approve framework | Review comments, approval decision and ratified copy | Pending |
-| 3 | Develop eight division mandates and role boundaries | Eight reviewed charters and approved delegations | Pending |
+| 2 | Review and approve framework | Review report completed; Revision 1, user review and formal approval / ratification still required | Review completed; approval pending |
+| 3 | Develop eight division mandates and role boundaries | Eight reviewed charters and approved delegations | Draft prepared; review and approval pending |
 | 4 | Develop audit procedures and templates | Audit manual, criteria, notice, evidence index, report, response and appeal templates | Pending |
 | 5 | Establish controlled registers | Audit universe, findings, risk, corrective action, approvals, evidence and verification registers | Pending |
 | 6 | Establish repository and technical architecture | Dedicated repository decision, access model, data model, security and backup plan | Pending |
