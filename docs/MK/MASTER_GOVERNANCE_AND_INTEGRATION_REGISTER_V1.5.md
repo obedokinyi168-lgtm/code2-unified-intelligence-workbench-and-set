@@ -164,3 +164,15 @@ The framework makes GitHub preservation mandatory for every project in which MK 
 MATRIX 4 coordinates workflow and quality checks; the responsible specialist system validates disciplinary content; the Referencing System verifies references within its mandate; JOSE functions investigate and assess evidence; OBE functions register and preserve controlled records. Repository commits must be verified and recorded by path and commit identifier. Sensitive or restricted material must be preserved through appropriately controlled storage and must not be exposed in a public repository. Approval of the framework does not itself prove project-by-project implementation or compliance.
 
 **Status:** Framework approved and committed; rollout across active projects, project indexing and compliance audits remain pending.
+
+
+## 12. MK-CIRP — Code Interrogation, Rectification and Performance Assurance System
+
+MK-CIRP development was authorised by decision **MK-CIRP-DEC-001** on 16 December 2026. The decision authorises MK-CIRP to initiate and schedule mandatory audits of MATRIX 1–9 without separate permission for each routine audit. Amendment authority remains with the competent MK authority; MK-CIRP cannot independently amend the MK Constitution or approved MATRIX instruments.
+
+Controlled development records:
+- Framework V1.0 Review Draft: `docs/MK/MK_CIRP_FRAMEWORK_V1.0_REVIEW_DRAFT.md`.
+- Decision MK-CIRP-DEC-001: `docs/MK/MK_CIRP_DECISION_MK-CIRP-DEC-001.md`.
+- Implementation Roadmap V1.0: `docs/MK/MK_CIRP_IMPLEMENTATION_ROADMAP_V1.0.md`.
+
+**Status:** Development authorised; framework review and formal ratification pending. Eight divisions are proposed, not established. No officers are appointed, no software is built, and no new baseline audit is certified complete by this entry. The original MATRIX repositories, identities, mandates and version histories remain authoritative for their respective systems.
