@@ -1,7 +1,7 @@
 # MK Central Governance Council — Establishment Decision (Draft)
 
 **Instrument ID:** MK-CGC-EST-001  
-**Version:** 0.4  
+**Version:** 0.5  
 **Status:** DRAFT — requires completion and formal approval  
 **Parent authority:** MK Constitution V1.0; MK Central Governance and Organizational Structure V1.0; MK Central Governance Council Charter V1.0  
 **Related ratification:** MK-RAT-CG-001  
@@ -155,7 +155,26 @@ The Council may be marked **OPERATIONAL** only after separate testing of meeting
 
 Approval, establishment and operational acceptance are separate states.
 
-## 11. Approval and record
+## 11. Founder instructions and preparation record
+
+The Founder has authorized preparation of this establishment decision for formal review. This instruction is a preparation authorization only; it is not formal constitutional approval, does not establish the Council, and does not appoint or activate any office-holder.
+
+The instruction record is as follows:
+
+| Item | Recorded instruction / status |
+|---|---|
+| Voting Council size | Five (5) voting members selected |
+| Names of the five voting members | Not supplied; nomination remains pending |
+| Chairperson arrangement | Founder designated as the proposed Chairperson arrangement; individual identity and authenticated appointment remain to be confirmed |
+| Deputy Chairperson | Not specified; remains unassigned |
+| Membership term | Proposed template term of 3 years, renewable once; not expressly approved or changed in the instruction received, so remains pending |
+| Final approval authority | Not specified; must be identified under the ratified Constitution |
+| Secretariat Head | Not specified; remains unassigned |
+| Additional instructions | Prepare the establishment decision for formal review; no constitutional approval or activation is implied |
+
+The five member name fields, personal Chairperson appointment, Deputy Chairperson, membership term decision, competent approving authority and Secretariat Head must be completed or formally deferred by the competent authority before the instrument can be finalized for adoption.
+
+## 12. Approval and record
 
 **Approving authority:** [TO BE COMPLETED]  
 **Name / authorized designation:** [TO BE COMPLETED]  
@@ -164,8 +183,8 @@ Approval, establishment and operational acceptance are separate states.
 **Decision register reference:** [TO BE COMPLETED]  
 **Records custodian:** [TO BE COMPLETED]
 
-**Current status:** DRAFT V0.4 — records the user's revised selection of five voting members and Founder chairperson arrangement, plus recommended quorum and decision rules recalibrated for a five-member Council and awaiting approval; no Council establishment, individual appointment, delegation or operational authority is created by this file.
+**Current status:** DRAFT V0.5 — records the Founder’s authorization to prepare the establishment decision for formal review, the selected five-member voting composition and Founder Chairperson arrangement. Five member identities and other outstanding governance particulars remain pending. No Council establishment, individual appointment, delegation or operational authority is created by this file.
 
-## 12. Change control
+## 13. Change control
 
 Any revision must be versioned, dated, accompanied by a change summary and reviewed for consistency with the Constitution, Council Charter and related registers. The ratified source instruments and historical records must remain unchanged. Conflicts must be referred to the competent constitutional authority; they must not be resolved by silently rewriting source documents.
