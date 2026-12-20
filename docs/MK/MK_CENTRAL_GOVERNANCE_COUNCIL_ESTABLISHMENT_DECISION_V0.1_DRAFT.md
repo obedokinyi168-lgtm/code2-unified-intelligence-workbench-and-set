@@ -1,7 +1,7 @@
 # MK Central Governance Council — Establishment Decision (Draft)
 
 **Instrument ID:** MK-CGC-EST-001  
-**Version:** 0.1  
+**Version:** 0.2  
 **Status:** DRAFT — requires completion and formal approval  
 **Parent authority:** MK Constitution V1.0; MK Central Governance and Organizational Structure V1.0; MK Central Governance Council Charter V1.0  
 **Related ratification:** MK-RAT-CG-001  
@@ -36,18 +36,20 @@ Proposed decision text, for adoption or amendment by the competent authority:
 
 ## 4. Council composition — approval required
 
-The following composition is a proposal for decision, not an appointment record.
+The user-selected composition below has been incorporated into this draft. It remains subject to formal adoption by the competent MK constitutional authority and does not itself appoint any person.
 
 | Position | Proposed number | Named office-holder | Appointment instrument |
 |---|---:|---|---|
-| Chairperson | 1 | [UNASSIGNED] | [PENDING] |
+| Chairperson | 1 | Founder (office designation selected; individual appointment not yet evidenced) | [PENDING] |
 | Deputy Chairperson | 1 | [UNASSIGNED] | [PENDING] |
-| Council members | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
+| Voting Council members | 7 | [SEVEN INDIVIDUALS NOT YET NOMINATED] | [PENDING] |
 | Secretariat Head (non-voting unless expressly authorized) | 1 | [UNASSIGNED] | [PENDING] |
 | Independent compliance/audit observer (non-voting) | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
 
-The approving authority must specify:
-- the number of voting members;
+The user has selected **seven (7) voting Council members** and the **Founder** as the Chairperson arrangement. These selections are recorded as proposed establishment parameters, pending formal approval. The founder designation does not by itself constitute an authenticated personal appointment.
+
+The approving authority must still specify:
+- the identities and eligibility of the seven voting members;
 - eligibility and selection criteria;
 - whether directorates and constituent systems are represented, and how;
 - whether external or independent members may serve;
@@ -160,7 +162,7 @@ Approval, establishment and operational acceptance are separate states.
 **Decision register reference:** [TO BE COMPLETED]  
 **Records custodian:** [TO BE COMPLETED]
 
-**Current status:** DRAFT — no Council establishment, appointment, delegation or operational authority is created by this file.
+**Current status:** DRAFT V0.2 — records the user's selection of seven voting members and Founder chairperson arrangement; no Council establishment, individual appointment, delegation or operational authority is created by this file.
 
 ## 12. Change control
 
