@@ -164,7 +164,7 @@ Approval, establishment and operational acceptance are separate states.
 **Decision register reference:** [TO BE COMPLETED]  
 **Records custodian:** [TO BE COMPLETED]
 
-**Current status:** DRAFT V0.3 — records the user's selection of five voting members and Founder chairperson arrangement, plus recommended quorum and decision rules recalibrated for a five-member Council and awaiting approval; no Council establishment, individual appointment, delegation or operational authority is created by this file.
+**Current status:** DRAFT V0.4 — records the user's revised selection of five voting members and Founder chairperson arrangement, plus recommended quorum and decision rules recalibrated for a five-member Council and awaiting approval; no Council establishment, individual appointment, delegation or operational authority is created by this file.
 
 ## 12. Change control
 
