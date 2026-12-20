@@ -1,7 +1,7 @@
 # MK Central Governance Council — Establishment Decision (Draft)
 
 **Instrument ID:** MK-CGC-EST-001  
-**Version:** 0.2  
+**Version:** 0.3  
 **Status:** DRAFT — requires completion and formal approval  
 **Parent authority:** MK Constitution V1.0; MK Central Governance and Organizational Structure V1.0; MK Central Governance Council Charter V1.0  
 **Related ratification:** MK-RAT-CG-001  
@@ -62,14 +62,16 @@ Representation on the Council does not give a member authority to surrender, ame
 
 The competent authority must approve the rules below before the Council may make collective decisions.
 
-- **Quorum:** [DEFINE NUMBER OR FRACTION; identify whether Chairperson or Deputy must be present]
-- **Ordinary decisions:** [DEFINE voting threshold]
-- **Reserved recommendations:** [DEFINE voting threshold and referral route]
-- **Tie:** [DEFINE whether motion fails, is deferred, or another lawful procedure applies]
-- **Written / urgent decisions:** [DEFINE permitted procedure and later recording]
-- **Remote participation:** [DEFINE verification and record requirements]
+The following are **recommended rules for formal consideration**, not adopted rules:
 
-No quorum or voting rule is implied by this draft. Until approved, the Council cannot claim binding collective decision authority.
+- **Quorum:** 4 of the 7 voting members. The Chairperson or formally appointed Deputy Chairperson should preside; their absence does not automatically invalidate a meeting if the approved standing orders provide a lawful presiding arrangement.
+- **Ordinary decisions:** More than half of votes cast by eligible members present and voting.
+- **Reserved recommendations:** At least 5 affirmative votes of the 7 voting members, followed by referral to the competent MK constitutional authority wherever constitutional approval is required.
+- **Tie:** The motion fails and may be brought back at a later meeting; no casting vote is proposed.
+- **Written / urgent decisions:** Permitted only if expressly authorized in approved standing orders, with identity verification, a defined response window and entry in the decision register.
+- **Remote participation:** Permitted where participant identity, simultaneous participation, confidentiality and reliable minute-taking can be verified.
+
+These recommendations require formal approval. Until the competent authority adopts the rules, the Council cannot claim binding collective decision authority.
 
 ## 6. Delegated powers and limits
 
@@ -162,7 +164,7 @@ Approval, establishment and operational acceptance are separate states.
 **Decision register reference:** [TO BE COMPLETED]  
 **Records custodian:** [TO BE COMPLETED]
 
-**Current status:** DRAFT V0.2 — records the user's selection of seven voting members and Founder chairperson arrangement; no Council establishment, individual appointment, delegation or operational authority is created by this file.
+**Current status:** DRAFT V0.3 — records the user's selection of seven voting members and Founder chairperson arrangement, plus recommended quorum and decision rules awaiting approval; no Council establishment, individual appointment, delegation or operational authority is created by this file.
 
 ## 12. Change control
 
