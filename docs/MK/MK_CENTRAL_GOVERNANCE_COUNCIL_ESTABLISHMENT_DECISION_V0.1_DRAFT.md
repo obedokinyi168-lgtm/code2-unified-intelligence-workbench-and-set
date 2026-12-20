@@ -1,7 +1,7 @@
 # MK Central Governance Council — Establishment Decision (Draft)
 
 **Instrument ID:** MK-CGC-EST-001  
-**Version:** 0.3  
+**Version:** 0.4  
 **Status:** DRAFT — requires completion and formal approval  
 **Parent authority:** MK Constitution V1.0; MK Central Governance and Organizational Structure V1.0; MK Central Governance Council Charter V1.0  
 **Related ratification:** MK-RAT-CG-001  
@@ -36,20 +36,20 @@ Proposed decision text, for adoption or amendment by the competent authority:
 
 ## 4. Council composition — approval required
 
-The user-selected composition below has been incorporated into this draft. It remains subject to formal adoption by the competent MK constitutional authority and does not itself appoint any person.
+The user-selected composition below has been incorporated into this draft. The current selection supersedes the earlier seven-member draft proposal. It remains subject to formal adoption by the competent MK constitutional authority and does not itself appoint any person.
 
 | Position | Proposed number | Named office-holder | Appointment instrument |
 |---|---:|---|---|
 | Chairperson | 1 | Founder (office designation selected; individual appointment not yet evidenced) | [PENDING] |
 | Deputy Chairperson | 1 | [UNASSIGNED] | [PENDING] |
-| Voting Council members | 7 | [SEVEN INDIVIDUALS NOT YET NOMINATED] | [PENDING] |
+| Voting Council members | 5 | [FIVE INDIVIDUALS NOT YET NOMINATED] | [PENDING] |
 | Secretariat Head (non-voting unless expressly authorized) | 1 | [UNASSIGNED] | [PENDING] |
 | Independent compliance/audit observer (non-voting) | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
 
-The user has selected **seven (7) voting Council members** and the **Founder** as the Chairperson arrangement. These selections are recorded as proposed establishment parameters, pending formal approval. The founder designation does not by itself constitute an authenticated personal appointment.
+The user has selected **five (5) voting Council members** and the **Founder** as the Chairperson arrangement. These selections are recorded as proposed establishment parameters, pending formal approval. The founder designation does not by itself constitute an authenticated personal appointment.
 
 The approving authority must still specify:
-- the identities and eligibility of the seven voting members;
+- the identities and eligibility of the five voting members;
 - eligibility and selection criteria;
 - whether directorates and constituent systems are represented, and how;
 - whether external or independent members may serve;
@@ -64,9 +64,9 @@ The competent authority must approve the rules below before the Council may make
 
 The following are **recommended rules for formal consideration**, not adopted rules:
 
-- **Quorum:** 4 of the 7 voting members. The Chairperson or formally appointed Deputy Chairperson should preside; their absence does not automatically invalidate a meeting if the approved standing orders provide a lawful presiding arrangement.
+- **Quorum:** 3 of the 5 voting members. The Chairperson or formally appointed Deputy Chairperson should preside; their absence does not automatically invalidate a meeting if the approved standing orders provide a lawful presiding arrangement.
 - **Ordinary decisions:** More than half of votes cast by eligible members present and voting.
-- **Reserved recommendations:** At least 5 affirmative votes of the 7 voting members, followed by referral to the competent MK constitutional authority wherever constitutional approval is required.
+- **Reserved recommendations:** At least 4 affirmative votes of the 5 voting members, followed by referral to the competent MK constitutional authority wherever constitutional approval is required.
 - **Tie:** The motion fails and may be brought back at a later meeting; no casting vote is proposed.
 - **Written / urgent decisions:** Permitted only if expressly authorized in approved standing orders, with identity verification, a defined response window and entry in the decision register.
 - **Remote participation:** Permitted where participant identity, simultaneous participation, confidentiality and reliable minute-taking can be verified.
@@ -164,7 +164,7 @@ Approval, establishment and operational acceptance are separate states.
 **Decision register reference:** [TO BE COMPLETED]  
 **Records custodian:** [TO BE COMPLETED]
 
-**Current status:** DRAFT V0.3 — records the user's selection of seven voting members and Founder chairperson arrangement, plus recommended quorum and decision rules awaiting approval; no Council establishment, individual appointment, delegation or operational authority is created by this file.
+**Current status:** DRAFT V0.3 — records the user's selection of five voting members and Founder chairperson arrangement, plus recommended quorum and decision rules recalibrated for a five-member Council and awaiting approval; no Council establishment, individual appointment, delegation or operational authority is created by this file.
 
 ## 12. Change control
 
