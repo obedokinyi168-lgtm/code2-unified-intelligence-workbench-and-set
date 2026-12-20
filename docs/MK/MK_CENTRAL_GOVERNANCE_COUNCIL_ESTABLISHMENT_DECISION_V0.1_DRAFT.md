@@ -1,0 +1,167 @@
+# MK Central Governance Council — Establishment Decision (Draft)
+
+**Instrument ID:** MK-CGC-EST-001  
+**Version:** 0.1  
+**Status:** DRAFT — requires completion and formal approval  
+**Parent authority:** MK Constitution V1.0; MK Central Governance and Organizational Structure V1.0; MK Central Governance Council Charter V1.0  
+**Related ratification:** MK-RAT-CG-001  
+**Repository:** `docs/MK/`
+
+## 1. Purpose
+
+This instrument is the required separate decision for establishing the MK Central Governance Council (CGC). It implements, but does not amend, the ratified Constitution and Council Charter.
+
+The Council shall become established only when this decision is completed, formally approved by the competent MK constitutional authority, and the required membership and operating records are entered in the controlled registers.
+
+## 2. Decision status and non-effect
+
+This document is a draft template. It does not establish the Council, appoint any person, create a quorum, activate delegated powers, authorize expenditure, or certify operational readiness.
+
+No blank field may be treated as an approval. No office-holder may exercise Council authority until the relevant establishment and appointment instruments are approved and recorded.
+
+## 3. Establishment decision
+
+**Decision identifier:** MK-CGC-EST-001  
+**Decision date:** [TO BE COMPLETED]  
+**Effective date:** [TO BE COMPLETED]  
+**Approving authority and capacity:** [TO BE COMPLETED]  
+**Approval evidence / authenticated record:** [TO BE COMPLETED]
+
+Proposed decision text, for adoption or amendment by the competent authority:
+
+> The MK Central Governance Council is hereby established as the collective central coordination, policy-review and implementation-oversight body of MK, operating strictly within the MK Constitution, the ratified Council Charter and written delegations. Its establishment does not transfer specialist operational authority from constituent systems and does not authorize the Council to amend the Constitution or exercise powers reserved to the competent constitutional authority.
+
+**Adoption outcome:** [APPROVED / RETURNED FOR REVISION / REJECTED]  
+**Recorded by:** [TO BE COMPLETED]
+
+## 4. Council composition — approval required
+
+The following composition is a proposal for decision, not an appointment record.
+
+| Position | Proposed number | Named office-holder | Appointment instrument |
+|---|---:|---|---|
+| Chairperson | 1 | [UNASSIGNED] | [PENDING] |
+| Deputy Chairperson | 1 | [UNASSIGNED] | [PENDING] |
+| Council members | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
+| Secretariat Head (non-voting unless expressly authorized) | 1 | [UNASSIGNED] | [PENDING] |
+| Independent compliance/audit observer (non-voting) | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
+
+The approving authority must specify:
+- the number of voting members;
+- eligibility and selection criteria;
+- whether directorates and constituent systems are represented, and how;
+- whether external or independent members may serve;
+- voting status of each position;
+- membership terms, renewal limits and succession arrangements.
+
+Representation on the Council does not give a member authority to surrender, amend or override the mandate of the system they represent.
+
+## 5. Quorum and voting — approval required
+
+The competent authority must approve the rules below before the Council may make collective decisions.
+
+- **Quorum:** [DEFINE NUMBER OR FRACTION; identify whether Chairperson or Deputy must be present]
+- **Ordinary decisions:** [DEFINE voting threshold]
+- **Reserved recommendations:** [DEFINE voting threshold and referral route]
+- **Tie:** [DEFINE whether motion fails, is deferred, or another lawful procedure applies]
+- **Written / urgent decisions:** [DEFINE permitted procedure and later recording]
+- **Remote participation:** [DEFINE verification and record requirements]
+
+No quorum or voting rule is implied by this draft. Until approved, the Council cannot claim binding collective decision authority.
+
+## 6. Delegated powers and limits
+
+The Council may exercise only powers expressly delegated in a separate written instrument. The delegation register must identify the power, scope, limits, duration, delegator, recipient, effective date, revocation conditions and review route.
+
+Unless separately and lawfully delegated, the Council may:
+- coordinate implementation of ratified MK policies;
+- review consolidated reports, risks and cross-system issues;
+- recommend policy, priorities, resources and corrective actions to the competent authority;
+- monitor implementation and request reports through approved procedures;
+- maintain a documented decision, recommendation and action record.
+
+The Council may not:
+- amend or supersede the MK Constitution;
+- appoint itself or appoint office-holders without authority;
+- create, merge, rename or terminate constituent systems;
+- alter a constituent system's mandate or originating records;
+- assume specialist operational work assigned to a constituent system;
+- override external legal, regulatory, university or ethics authorities;
+- convert a recommendation into an approval;
+- certify implementation, testing or operational readiness without evidence and competent acceptance.
+
+## 7. Terms, conduct and conflicts
+
+The approved rules must specify:
+- term length, commencement, renewal and maximum tenure;
+- resignation, suspension, removal and replacement;
+- attendance and minimum participation;
+- confidentiality and secure handling of records;
+- declaration of actual, potential and perceived conflicts;
+- recusal from affected deliberation and decisions;
+- recording of dissent and minority opinions;
+- protection against retaliation for good-faith reporting;
+- complaints, review and appeal routes.
+
+All declarations, recusals, dissent and decisions must be recorded.
+
+## 8. Secretariat and records
+
+The Central Executive Secretariat shall provide administrative support only after its own establishment, staffing, access controls and procedures are separately evidenced.
+
+The Council's controlled records must include:
+1. establishment decision and amendments;
+2. membership and appointment register;
+3. delegation register;
+4. approved standing orders and meeting rules;
+5. meeting notices, agendas and attendance;
+6. conflict declarations and recusals;
+7. minutes, decisions, recommendations and dissent;
+8. action, risk and escalation registers;
+9. reports and supporting evidence;
+10. review, audit and handover records.
+
+The custodian, secure repository, access classification, retention rules, backup and recovery arrangements must be approved before operational records are handled.
+
+## 9. Preconditions for commencement
+
+The Council may be marked **ESTABLISHED** only when all of the following are evidenced:
+
+- [ ] This establishment decision is formally approved.
+- [ ] Composition and voting membership are approved.
+- [ ] Appointment instruments are signed or otherwise formally authenticated.
+- [ ] Chairperson and Deputy Chairperson appointments are recorded.
+- [ ] Quorum and voting rules are approved.
+- [ ] Delegated powers and limits are documented.
+- [ ] Conflict declarations and recusals process is active.
+- [ ] Secretariat support and records custody are authorized.
+- [ ] Secure decision and membership registers are configured.
+- [ ] Standing orders and meeting procedures are approved.
+
+The Council may be marked **OPERATIONAL** only after separate testing of meeting administration, decision recording, access control, reporting, escalation, record integrity and audit independence, followed by a documented readiness acceptance.
+
+## 10. Controlled status vocabulary
+
+- **Draft:** this instrument is being prepared.
+- **Approved:** the competent authority has formally adopted this instrument.
+- **Established:** all establishment preconditions in Section 9 are evidenced.
+- **Operational:** required procedures, people, records, controls and resources have been tested and accepted.
+- **Suspended:** a competent authority has formally suspended the Council.
+- **Dissolved:** a competent authority has formally dissolved the Council under the Constitution.
+
+Approval, establishment and operational acceptance are separate states.
+
+## 11. Approval and record
+
+**Approving authority:** [TO BE COMPLETED]  
+**Name / authorized designation:** [TO BE COMPLETED]  
+**Signature or authenticated approval reference:** [TO BE COMPLETED]  
+**Date:** [TO BE COMPLETED]  
+**Decision register reference:** [TO BE COMPLETED]  
+**Records custodian:** [TO BE COMPLETED]
+
+**Current status:** DRAFT — no Council establishment, appointment, delegation or operational authority is created by this file.
+
+## 12. Change control
+
+Any revision must be versioned, dated, accompanied by a change summary and reviewed for consistency with the Constitution, Council Charter and related registers. The ratified source instruments and historical records must remain unchanged. Conflicts must be referred to the competent constitutional authority; they must not be resolved by silently rewriting source documents.
