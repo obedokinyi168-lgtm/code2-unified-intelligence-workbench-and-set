@@ -1,6 +1,6 @@
 # Implementation and Evidence Register
 
-**Document ID:** IPG-IER-001 | **Version:** 1.0.4-draft  
+**Document ID:** IPG-IER-001 | **Version:** 1.0.5-draft  
 **Repository:** obedokinyi168-lgtm/code2-unified-intelligence-workbench-and-set  
 **Branch:** mk/introduction-physical-geography-foundation
 
@@ -19,11 +19,15 @@ Planned; Drafted; Source-checked; Technically tested; Independently reviewed; In
 | IPG-07 | PGF-02 Earth as a Planet teaching dossier | Drafted | Source verification; calculation and GIS practical testing; regional data validation; independent review | Module review |
 | IPG-08 | PGF-03 Earth Materials and Tectonics teaching dossier | Drafted | Mineral/rock content verification; structural and tectonic review; geological map and data validation; lab/field safety review; independent review | Module review |
 | IPG-09 | PGF-04 Geomorphology teaching dossier | Drafted | Specialist review of process geomorphology; quantitative equation and morphometry checks; DEM/drainage practical testing; regional source and map verification; field/lab safety review; independent review | Module review |
-| IPG-10 | PGF-05 to PGF-24 teaching dossiers | Planned | Complete module dossiers | Per-module review |
-| IPG-11 | Research and dataset programme | Planned | Acquired datasets, licences, metadata and analysis | Data QA |
-| IPG-12 | International benchmarking | Planned | Primary institutional documents and comparison matrix | Source verification |
-| IPG-13 | Independent assurance | Planned | Reviewer reports and corrective-action closure | Independent sign-off |
-| IPG-14 | Institutional acceptance | Not claimed | Formal written approval | Competent authority |
+| IPG-10 | PGF-05 Meteorology teaching dossier | Drafted | Atmospheric physics and dynamics review; humidity/lapse-rate/wind and forecast-verification equation checks; instrument and WMO-method review; KMD source/version verification; archived chart/satellite practical testing; station/field safety review; independent review | Module review |
+| IPG-11 | PGF-06 to PGF-24 teaching dossiers | Planned | Complete module dossiers | Per-module review |
+| IPG-12 | Research and dataset programme | Planned | Acquired datasets, licences, metadata and analysis | Data QA |
+| IPG-13 | International benchmarking | Planned | Primary institutional documents and comparison matrix | Source verification |
+| IPG-14 | Independent assurance | Planned | Reviewer reports and corrective-action closure | Independent sign-off |
+| IPG-15 | Institutional acceptance | Not claimed | Formal written approval | Competent authority |
+
+## PGF-05 evidence note
+PGF-05 is a drafted teaching dossier with 16 learning outcomes, a 14-week indicative sequence, atmospheric-process teaching notes, nine practical designs, Kenyan/East African applications, quantitative methods, a proposed assessment scheme, advanced research extensions, source leads and an assurance checklist. Source leads include NOAA/National Weather Service JetStream and learning lessons; Kenya Meteorological Department climate-data management, observation, forecasting and climate-service materials; and WMO instrument guidance. Exact editions, report periods, technical details, regional interpretations and data-access/licensing conditions require formal verification. No station visit, instruments, datasets or fieldwork are claimed as acquired or completed. No forecast has been issued, and no practical delivery, independent review or institutional approval is claimed.
 
 ## PGF-04 evidence note
 PGF-04 is a drafted teaching dossier with 16 learning outcomes, a 14-week indicative sequence, process-based teaching notes, eight practical designs, Kenyan/East African applications, quantitative terrain and drainage methods, a proposed assessment scheme, advanced research extensions, source leads and an assurance checklist. Source leads include USGS geomorphology, sediment and landslide resources; NASA Earth Observatory; InTeGrate/SERC; the National Geodata Centre for Kenya/BGS; Kenya's National Spatial Plan; Water Resources Authority; and NEMA coastal reporting. The exact publication versions, regional interpretation, maps, licences and datasets require formal verification. No data, specimens, field sites or equipment are claimed as acquired or validated. No practical delivery, independent review or institutional approval is claimed.
