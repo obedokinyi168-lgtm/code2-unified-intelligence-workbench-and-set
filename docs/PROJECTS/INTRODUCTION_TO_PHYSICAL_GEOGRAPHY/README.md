@@ -2,7 +2,7 @@
 
 **Project ID:** IPG-MK-001  
 **Repository:** `obedokinyi168-lgtm/code2-unified-intelligence-workbench-and-set`  
-**Status:** Foundation package drafted on branch `mk/introduction-physical-geography-foundation`; review and acceptance outstanding.
+**Status:** Curriculum architecture and PGF-01 teaching dossier drafted on branch `mk/introduction-physical-geography-foundation`; review and acceptance outstanding.
 
 ## Purpose
 Develop a complete, progressively advanced physical geography curriculum and research-learning programme spanning undergraduate foundations through postdoctoral research capability. This is a curriculum-development project, not a claim of accredited qualification or institutional approval.
@@ -17,21 +17,23 @@ Existing project records in Raid111 identify this repository as the project work
 - [24-module catalogue](frameworks/24-MODULE-CATALOGUE.md)
 - [Learning outcomes and level progression](frameworks/LEARNING-OUTCOMES-AND-LEVEL-MATRIX.md)
 - [Assessment, practical and fieldwork framework](frameworks/ASSESSMENT-AND-PRACTICAL-FRAMEWORK.md)
+- [PGF-01 — Foundations of Physical Geography teaching dossier](academic-materials/PGF-01-FOUNDATIONS-OF-PHYSICAL-GEOGRAPHY.md)
 - [Implementation and evidence register](governance/IMPLEMENTATION-AND-EVIDENCE-REGISTER.md)
 - [Source and benchmarking register](research/SOURCE-AND-BENCHMARKING-REGISTER.md)
 
 ## Implementation stages
 1. Repository and source inspection — first-pass completed; reconciliation remains open.
-2. Curriculum architecture and learning outcomes — foundation drafts prepared in this branch.
-3. Module-by-module full course dossiers — not yet complete.
-4. Teaching notes, laboratory manuals, field guides and assessment banks — not yet complete.
-5. Dataset acquisition, GIS/remote-sensing practicals and reproducible modelling — not yet complete.
-6. International and regional benchmarking — source collection and verification outstanding.
-7. Independent academic assurance — not started.
-8. Institutional review and formal acceptance — not started.
+2. Curriculum architecture and learning outcomes — foundation drafts prepared.
+3. PGF-01 Foundations teaching dossier — first draft prepared; source and academic review outstanding.
+4. PGF-02 to PGF-24 module dossiers — not yet complete.
+5. Laboratory manuals, field guides and assessment banks — not yet complete.
+6. Dataset acquisition, GIS/remote-sensing practicals and reproducible modelling — not yet complete.
+7. International and regional benchmarking — source collection and verification outstanding.
+8. Independent academic assurance — not started.
+9. Institutional review and formal acceptance — not started.
 
 ## Evidence rules
 Distinguish proposed, drafted, source-checked, technically tested, independently reviewed, institutionally approved, implemented and accepted. Do not claim dataset acquisition, fieldwork, independent review, institutional approval or course completion without documentary evidence. Record exact source versions, citations, data provenance and limitations.
 
 ## Next work package
-Develop PGF-01, Foundations of Physical Geography, as a complete teaching dossier with lecture sequence, detailed explanations, diagrams, practicals, readings, formative questions, assessment rubric and source register. Continue module-by-module with independent evidence gates.
+Develop PGF-02, Earth as a Planet, as a complete teaching dossier. Continue module-by-module with source, practical, assessment and independent-review evidence gates.
