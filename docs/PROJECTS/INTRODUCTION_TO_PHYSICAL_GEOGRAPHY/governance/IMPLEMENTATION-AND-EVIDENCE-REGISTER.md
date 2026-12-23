@@ -1,6 +1,6 @@
 # Implementation and Evidence Register
 
-**Document ID:** IPG-IER-001 | **Version:** 1.0.1-draft  
+**Document ID:** IPG-IER-001 | **Version:** 1.0.2-draft  
 **Repository:** obedokinyi168-lgtm/code2-unified-intelligence-workbench-and-set  
 **Branch:** mk/introduction-physical-geography-foundation
 
@@ -16,11 +16,15 @@ Planned; Drafted; Source-checked; Technically tested; Independently reviewed; In
 | IPG-04 | Learning outcomes and level matrix | Drafted | Constructive alignment and level descriptors | Academic review |
 | IPG-05 | Assessment/practical framework | Drafted | Institutional rules, safety and assessment validation | Institutional alignment |
 | IPG-06 | PGF-01 Foundations teaching dossier | Drafted | Source checking, practical validation and independent review | Module review |
-| IPG-07 | PGF-02 to PGF-24 teaching dossiers | Planned | Complete module dossiers | Per-module review |
-| IPG-08 | Research and dataset programme | Planned | Acquired datasets, licences, metadata and analysis | Data QA |
-| IPG-09 | International benchmarking | Planned | Primary institutional documents and comparison matrix | Source verification |
-| IPG-10 | Independent assurance | Planned | Reviewer reports and corrective-action closure | Independent sign-off |
-| IPG-11 | Institutional acceptance | Not claimed | Formal written approval | Competent authority |
+| IPG-07 | PGF-02 Earth as a Planet teaching dossier | Drafted | Source verification; calculation and GIS practical testing; regional data validation; independent review | Module review |
+| IPG-08 | PGF-03 to PGF-24 teaching dossiers | Planned | Complete module dossiers | Per-module review |
+| IPG-09 | Research and dataset programme | Planned | Acquired datasets, licences, metadata and analysis | Data QA |
+| IPG-10 | International benchmarking | Planned | Primary institutional documents and comparison matrix | Source verification |
+| IPG-11 | Independent assurance | Planned | Reviewer reports and corrective-action closure | Independent sign-off |
+| IPG-12 | Institutional acceptance | Not claimed | Formal written approval | Competent authority |
+
+## PGF-02 evidence note
+PGF-02 is a drafted teaching dossier containing 14 weeks of indicative teaching, planetary and geodetic concepts, six practical exercises, regional applications, proposed assessment, advanced learning extensions and a source-verification checklist. NASA, NOAA, USGS and U.S. Naval Observatory source leads are cited in the dossier. The links and technical details still require formal checking and version capture. No practical datasets have been acquired or tested, and no independent or institutional approval is claimed.
 
 ## Known repository baseline
 - Raid111 contains a project record naming this repository as the project workspace.
