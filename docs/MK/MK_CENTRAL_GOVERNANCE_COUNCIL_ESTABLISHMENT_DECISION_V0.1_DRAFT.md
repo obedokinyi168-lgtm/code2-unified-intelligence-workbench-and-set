@@ -1,7 +1,7 @@
 # MK Central Governance Council — Establishment Decision (Draft)
 
 **Instrument ID:** MK-CGC-EST-001  
-**Version:** 0.1  
+**Version:** 0.5  
 **Status:** DRAFT — requires completion and formal approval  
 **Parent authority:** MK Constitution V1.0; MK Central Governance and Organizational Structure V1.0; MK Central Governance Council Charter V1.0  
 **Related ratification:** MK-RAT-CG-001  
@@ -36,18 +36,20 @@ Proposed decision text, for adoption or amendment by the competent authority:
 
 ## 4. Council composition — approval required
 
-The following composition is a proposal for decision, not an appointment record.
+The user-selected composition below has been incorporated into this draft. The current selection supersedes the earlier seven-member draft proposal. It remains subject to formal adoption by the competent MK constitutional authority and does not itself appoint any person.
 
 | Position | Proposed number | Named office-holder | Appointment instrument |
 |---|---:|---|---|
-| Chairperson | 1 | [UNASSIGNED] | [PENDING] |
+| Chairperson | 1 | Founder (office designation selected; individual appointment not yet evidenced) | [PENDING] |
 | Deputy Chairperson | 1 | [UNASSIGNED] | [PENDING] |
-| Council members | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
+| Voting Council members | 5 | [FIVE INDIVIDUALS NOT YET NOMINATED] | [PENDING] |
 | Secretariat Head (non-voting unless expressly authorized) | 1 | [UNASSIGNED] | [PENDING] |
 | Independent compliance/audit observer (non-voting) | [TO BE DECIDED] | [UNASSIGNED] | [PENDING] |
 
-The approving authority must specify:
-- the number of voting members;
+The user has selected **five (5) voting Council members** and the **Founder** as the Chairperson arrangement. These selections are recorded as proposed establishment parameters, pending formal approval. The founder designation does not by itself constitute an authenticated personal appointment.
+
+The approving authority must still specify:
+- the identities and eligibility of the five voting members;
 - eligibility and selection criteria;
 - whether directorates and constituent systems are represented, and how;
 - whether external or independent members may serve;
@@ -60,14 +62,16 @@ Representation on the Council does not give a member authority to surrender, ame
 
 The competent authority must approve the rules below before the Council may make collective decisions.
 
-- **Quorum:** [DEFINE NUMBER OR FRACTION; identify whether Chairperson or Deputy must be present]
-- **Ordinary decisions:** [DEFINE voting threshold]
-- **Reserved recommendations:** [DEFINE voting threshold and referral route]
-- **Tie:** [DEFINE whether motion fails, is deferred, or another lawful procedure applies]
-- **Written / urgent decisions:** [DEFINE permitted procedure and later recording]
-- **Remote participation:** [DEFINE verification and record requirements]
+The following are **recommended rules for formal consideration**, not adopted rules:
 
-No quorum or voting rule is implied by this draft. Until approved, the Council cannot claim binding collective decision authority.
+- **Quorum:** 3 of the 5 voting members. The Chairperson or formally appointed Deputy Chairperson should preside; their absence does not automatically invalidate a meeting if the approved standing orders provide a lawful presiding arrangement.
+- **Ordinary decisions:** More than half of votes cast by eligible members present and voting.
+- **Reserved recommendations:** At least 4 affirmative votes of the 5 voting members, followed by referral to the competent MK constitutional authority wherever constitutional approval is required.
+- **Tie:** The motion fails and may be brought back at a later meeting; no casting vote is proposed.
+- **Written / urgent decisions:** Permitted only if expressly authorized in approved standing orders, with identity verification, a defined response window and entry in the decision register.
+- **Remote participation:** Permitted where participant identity, simultaneous participation, confidentiality and reliable minute-taking can be verified.
+
+These recommendations require formal approval. Until the competent authority adopts the rules, the Council cannot claim binding collective decision authority.
 
 ## 6. Delegated powers and limits
 
@@ -151,7 +155,26 @@ The Council may be marked **OPERATIONAL** only after separate testing of meeting
 
 Approval, establishment and operational acceptance are separate states.
 
-## 11. Approval and record
+## 11. Founder instructions and preparation record
+
+The Founder has authorized preparation of this establishment decision for formal review. This instruction is a preparation authorization only; it is not formal constitutional approval, does not establish the Council, and does not appoint or activate any office-holder.
+
+The instruction record is as follows:
+
+| Item | Recorded instruction / status |
+|---|---|
+| Voting Council size | Five (5) voting members selected |
+| Names of the five voting members | Not supplied; nomination remains pending |
+| Chairperson arrangement | Founder designated as the proposed Chairperson arrangement; individual identity and authenticated appointment remain to be confirmed |
+| Deputy Chairperson | Not specified; remains unassigned |
+| Membership term | Proposed template term of 3 years, renewable once; not expressly approved or changed in the instruction received, so remains pending |
+| Final approval authority | Not specified; must be identified under the ratified Constitution |
+| Secretariat Head | Not specified; remains unassigned |
+| Additional instructions | Prepare the establishment decision for formal review; no constitutional approval or activation is implied |
+
+The five member name fields, personal Chairperson appointment, Deputy Chairperson, membership term decision, competent approving authority and Secretariat Head must be completed or formally deferred by the competent authority before the instrument can be finalized for adoption.
+
+## 12. Approval and record
 
 **Approving authority:** [TO BE COMPLETED]  
 **Name / authorized designation:** [TO BE COMPLETED]  
@@ -160,8 +183,8 @@ Approval, establishment and operational acceptance are separate states.
 **Decision register reference:** [TO BE COMPLETED]  
 **Records custodian:** [TO BE COMPLETED]
 
-**Current status:** DRAFT — no Council establishment, appointment, delegation or operational authority is created by this file.
+**Current status:** DRAFT V0.5 — records the Founder’s authorization to prepare the establishment decision for formal review, the selected five-member voting composition and Founder Chairperson arrangement. Five member identities and other outstanding governance particulars remain pending. No Council establishment, individual appointment, delegation or operational authority is created by this file.
 
-## 12. Change control
+## 13. Change control
 
 Any revision must be versioned, dated, accompanied by a change summary and reviewed for consistency with the Constitution, Council Charter and related registers. The ratified source instruments and historical records must remain unchanged. Conflicts must be referred to the competent constitutional authority; they must not be resolved by silently rewriting source documents.
