@@ -1,76 +1,37 @@
 # Introduction to Physical Geography
 
-## Project repository record
-
-**Project:** Introduction to Physical Geography  
+**Project ID:** IPG-MK-001  
 **Repository:** `obedokinyi168-lgtm/code2-unified-intelligence-workbench-and-set`  
-**Record type:** Project workspace charter and status register  
-**Status:** Initial repository record
+**Status:** Foundation package drafted on branch `mk/introduction-physical-geography-foundation`; review and acceptance outstanding.
 
-## 1. Repository rule
+## Purpose
+Develop a complete, progressively advanced physical geography curriculum and research-learning programme spanning undergraduate foundations through postdoctoral research capability. This is a curriculum-development project, not a claim of accredited qualification or institutional approval.
 
-GitHub is the central documented and version-controlled repository for this project. Project instruments, research records, academic materials, source registers, decisions, approvals, implementation evidence, audits, and revision history are to be preserved here.
+## Governance and boundaries
+MK coordinates the project under its applicable governance. Participating research systems retain their independent mandates, constitutions, decision rights and records. Repository storage does not merge systems or transfer authority. The BOT PROGRAM repository is a software/workbench environment; this project does not alter its institutional governance or enable agents.
 
-GitHub is the storage and version-control location. It does not merge the mandates, identities, governance, or internal architectures of participating MATRIX systems and codes.
+Existing project records in Raid111 identify this repository as the project workspace. Raid111 also contains a related but distinct SEKU CGN 203 Physical Geography II resource, marked draft/partially verified and not an SEKU-approved syllabus. The curriculum-matrix repository contains a BSc Geography and Environmental Studies Year 1 course specification that is also a draft comparative source, not institutional approval.
 
-## 2. Project scope
+## Curriculum package
+- [Master curriculum framework](frameworks/MASTER-CURRICULUM-FRAMEWORK.md)
+- [24-module catalogue](frameworks/24-MODULE-CATALOGUE.md)
+- [Learning outcomes and level progression](frameworks/LEARNING-OUTCOMES-AND-LEVEL-MATRIX.md)
+- [Assessment, practical and fieldwork framework](frameworks/ASSESSMENT-AND-PRACTICAL-FRAMEWORK.md)
+- [Implementation and evidence register](governance/IMPLEMENTATION-AND-EVIDENCE-REGISTER.md)
+- [Source and benchmarking register](research/SOURCE-AND-BENCHMARKING-REGISTER.md)
 
-The project concerns the systematic study and teaching of physical geography, including its concepts, theories, Earth systems, processes, methods, evidence, spatial patterns, and applied research. The detailed academic scope and curriculum are to be developed and approved through the applicable academic framework.
+## Implementation stages
+1. Repository and source inspection — first-pass completed; reconciliation remains open.
+2. Curriculum architecture and learning outcomes — foundation drafts prepared in this branch.
+3. Module-by-module full course dossiers — not yet complete.
+4. Teaching notes, laboratory manuals, field guides and assessment banks — not yet complete.
+5. Dataset acquisition, GIS/remote-sensing practicals and reproducible modelling — not yet complete.
+6. International and regional benchmarking — source collection and verification outstanding.
+7. Independent academic assurance — not started.
+8. Institutional review and formal acceptance — not started.
 
-## 3. Applicable-system governance
+## Evidence rules
+Distinguish proposed, drafted, source-checked, technically tested, independently reviewed, institutionally approved, implemented and accepted. Do not claim dataset acquisition, fieldwork, independent review, institutional approval or course completion without documentary evidence. Record exact source versions, citations, data provenance and limitations.
 
-The project follows the user's universal project-activation rule: identify the project and owner; consult the master register and relevant instruments; record applicability, dependencies, conflicts, and unavailable or unverified instruments; and activate systems sequentially where required.
-
-Systems remain independent. Any exchange of information or services must be explicit, documented, and consistent with each system's mandate.
-
-## 4. Current project decisions and status
-
-| Item | Recorded position | Status |
-|---|---|---|
-| Project identity | Introduction to Physical Geography | Established |
-| MATRIX 3 — Geographical Research System | Its 20-division structure was approved in principle as the initial organisational structure, subject to formal constitutional ratification | Ratification/implementation not evidenced by this record |
-| MATRIX 1 — master activation rule | Universal project-activation rule applies; relevant systems and instruments must be checked and applicability documented | Rule recorded; project-specific audit required |
-| MATRIX 6 — academic framework | User directed revision of the academic framework before proceeding and requested a PDF version | Revision pending; do not treat as approved |
-| Sequential activation | Activate one system at a time and wait for the user's approval before activating the next, where this procedure has been directed | Required for the current activation sequence |
-
-This status table is a record of known decisions, not evidence that any system has completed operational implementation.
-
-## 5. Records to maintain
-
-Maintain separate, dated records for:
-- project charter, objectives, scope, and learning outcomes;
-- system applicability and activation decisions;
-- academic framework versions and approval decisions;
-- physical geography divisions, themes, and research programmes;
-- course and topic materials, teaching notes, and assessments;
-- research protocols, datasets, fieldwork records, and analytical outputs;
-- source and reference registers, including verification and access status;
-- implementation evidence, audit findings, risks, and corrective actions;
-- decisions, approvals, change history, and superseded versions.
-
-## 6. Evidence and version-control rules
-
-1. Distinguish proposed, drafted, approved, ratified, implemented, and independently verified records.
-2. Never describe a system, register, appointment, integration, or operational capability as implemented without evidence.
-3. Preserve approved and ratified versions; create a new version for substantive revisions rather than silently overwriting authoritative records.
-4. Record the decision-maker, date, version, status, and supporting evidence for each approval.
-5. Record source provenance and verification status for academic claims and references.
-6. Keep credentials, API keys, passwords, private tokens, and other secrets out of GitHub. Use protected repository secrets or the relevant service's secure environment-variable facility.
-7. Binary documents such as approved PDFs and Word handbooks should be stored in a clearly organised document archive, with descriptive filenames and corresponding register entries.
-
-## 7. Initial directory plan
-
-- `frameworks/` — academic frameworks and approved revisions
-- `governance/` — project decisions, applicability, activation, and approvals
-- `research/` — research programmes, protocols, fieldwork, and findings
-- `academic-materials/` — topics, lessons, handbooks, and assessments
-- `references/` — bibliographies, source registers, and verification records
-- `datasets/` — metadata, documentation, and permitted research data
-- `reports/` — progress, implementation, and audit reports
-- `archive/` — superseded and preserved records
-
-Directory creation and content population should be recorded as they occur. This plan does not imply that all records or integrations already exist.
-
-## 8. Next controlled action
-
-Revise the MATRIX 6 academic framework for this project, preserving the user's requirement for review before proceeding and PDF output for that requested framework. Record the revision as a draft until the user approves it. Then continue the authorised sequential activation process.
+## Next work package
+Develop PGF-01, Foundations of Physical Geography, as a complete teaching dossier with lecture sequence, detailed explanations, diagrams, practicals, readings, formative questions, assessment rubric and source register. Continue module-by-module with independent evidence gates.
