@@ -1,0 +1,16 @@
+decision_id,topic,decision_required,why_it_is_unresolved,competent_decision_source,affected_participants,status,blocks_ratification
+UI-DEC-001,Founding authority,Identify the person or body empowered to establish the parent,Authority cannot be inferred from repository ownership or drafting activity,,All proposed participants,OPEN,YES
+UI-DEC-002,Institutional form,Decide whether the parent is an internal institution federation association or other form,Form may create different legal and governance requirements,,All proposed participants,OPEN,YES
+UI-DEC-003,Jurisdiction,Determine applicable legal jurisdiction and registration requirements,No jurisdiction has been authorised or evidenced,,All proposed participants,OPEN,YES
+UI-DEC-004,Parent organs,Approve final organs composition mandates and reporting lines,These structures are not settled,,All proposed participants,OPEN,YES
+UI-DEC-005,Appointments,Define appointment removal terms conflicts and accountability,No parent offices or appointments have been created,,All proposed participants,OPEN,YES
+UI-DEC-006,Decision rules,Set quorum voting consensus and participant-consent protections,No decision thresholds may be invented by the draft,,All proposed participants,OPEN,YES
+UI-DEC-007,Finance,Decide budget funding resource allocation and financial controls,No financial obligations may arise from a draft,,Affected participants,OPEN,YES
+UI-DEC-008,Amendment,Adopt amendment thresholds and review cycle,Constitutional change procedure needs competent approval,,All proposed participants,OPEN,YES
+UI-DEC-009,Disputes,Select agreed dispute process and jurisdiction if any,This draft does not create arbitration or compulsory adjudication,,Affected parties,OPEN,YES
+UI-DEC-010,Membership,Set admission suspension and withdrawal authority and procedure,No participant is admitted by listing or participation in discussion,,Each proposed constituent,OPEN,YES
+UI-DEC-011,BOT PROGRAM boundary,Approve any future relationship or scope change between institution and software platform,Current README defines BOT PROGRAM as software supporting MATRIX 1 and not institutional authority,,Affected owners and authorities,OPEN,YES
+UI-DEC-012,Shared services,Define providers service levels access rules incident response and exit,Technical access must not become institutional authority,,Affected service participants,OPEN,YES
+UI-DEC-013,Data governance,Set data classes custody transfer retention deletion and cross-border rules,No broad data rights arise from federation concept,,Source and receiving participants,OPEN,YES
+UI-DEC-014,Independent assurance,Define independent reviewers and review authority,Self-assessment cannot be presented as independent assurance,,Founding authority and participants,OPEN,YES
+UI-DEC-015,Commencement,Define final effective date transition and initial accession schedule,No commencement or participant accession is evidenced,,Founding authority and each constituent,OPEN,YES

@@ -1,0 +1,4 @@
+record_id,instrument_version,decision_type,participant_or_parent,competent_authority,authority_source_reference,decision_date,effective_date,decision_status,approved_scope,conditions,evidence_location,review_due_date,recorded_by,independent_verifier,notes
+UI-RAT-0001,UI-CONST-DRAFT-0.1.0,FOUNDING_RATIFICATION,Unified Intelligence,,,,,PROPOSED,,,,,,,"Template only; no approval is asserted"
+UI-ACC-0001,UI-CONST-DRAFT-0.1.0,CONSTITUENT_ACCESSION,[constituent name],,,,,,PROPOSED,,,,,,,"Create one record per constituent; do not infer consent"
+UI-JOINT-0001,UI-CONST-DRAFT-0.1.0,JOINT_PROGRAMME,[programme and participants],,,,,,PROPOSED,,,,,,,"Programme-specific consent required"
