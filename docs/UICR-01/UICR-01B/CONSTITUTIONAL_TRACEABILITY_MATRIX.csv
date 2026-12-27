@@ -5,7 +5,7 @@ CP-03,Limited parent competence,3;5;8,Enumerated powers and written delegations,
 CP-04,Voluntary participation,6;16,Affirmative accession instrument,UICR-C01;UICR-C04
 CP-05,No implied consent,6;8;16,Silence or listing cannot create approval,UICR-C01;UICR-C11;UICR-C12
 CP-06,Subsidiarity,4;5;8,Decision remains with lowest competent authority,UICR-C02;UICR-C04
-CP-07,Non-domination,5;7;14,No technical or resource privilege creates command,UICR-C03;UICR-C07
+CP-07,Non-domination,5;7;10,No technical or resource privilege creates command,UICR-C03;UICR-C07
 CP-08,Ownership and provenance,9;14,Origin and custody preserved,UICR-C07;UICR-C13
 CP-09,Controlled interoperability,9;10,Default-deny and scoped approval,UICR-C05;UICR-C13
 CP-10,Least privilege,9;10,Separate service and access schedule,UICR-C05;UICR-C13
@@ -14,10 +14,10 @@ CP-12,Separation of duties,8;11,Independent review distinct from implementation,
 CP-13,Independent assurance,11;16,Independent reviewer evidence,UICR-C06;UICR-C09
 CP-14,Evidence before status,8;11;16,Status requires source instruments,UICR-C01;UICR-C06;UICR-C12;UICR-C14
 CP-15,Human accountability,5;7;8,Human competent authority identified,UICR-C03;UICR-C04
-CP-16,Reversibility and exit,13;14,Revocation and withdrawal process,UICR-C07;UICR-C08
+CP-16,Reversibility and exit,8;14,Revocation of delegations and access; participant withdrawal,UICR-C07;UICR-C08
 CP-17,Due process,12;14,Notice reasons response and review,UICR-C10
 CP-18,Proportionality,12;14,Scope-limited suspension and containment,UICR-C10
-CP-19,Historical preservation,9;14;15,Versioned records and evidence retention,UICR-C07;UICR-C12
-CP-20,Transparency with protection,9;11;12,Participant access and confidentiality,UICR-C05;UICR-C10
+CP-19,Historical preservation,9;14,Versioned records and evidence retention,UICR-C07;UICR-C12
+CP-20,Transparency with protection,9;11,Participant access and confidentiality,UICR-C05;UICR-C10
 CP-21,Equality of constitutional standing,4;6,Equal protection of reserved powers,UICR-C02;UICR-C04
 CP-22,No authority by technology,5;8;10,Technical role separated from institutional authority,UICR-C03;UICR-C13
